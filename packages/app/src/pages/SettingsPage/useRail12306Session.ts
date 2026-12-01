@@ -65,7 +65,7 @@ function writeStoredRail12306Session(sessionId: string, accountLabel: string, au
   window.localStorage.setItem(RAIL_12306_SESSION_KEY, JSON.stringify(payload));
 }
 
-function clearStoredRail12306Session() {
+export function clearStoredRail12306Session() {
   if (typeof window === 'undefined') {
     return;
   }

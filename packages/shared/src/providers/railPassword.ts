@@ -30,7 +30,7 @@ const FK = [0xa3b1bac6, 0x56aa3350, 0x677d9197, 0xb27022dc] as const;
 const SM4_KEY = 'tiekeyuankp12306';
 
 function stringToArray(value: string) {
-  return Array.from(Buffer.from(value, 'utf8'));
+  return Array.from(new TextEncoder().encode(value));
 }
 
 function rotateLeft(x: number, y: number) {
@@ -134,7 +134,7 @@ function encryptEcb(plaintext: string, key: string) {
     }
   }
 
-  return Buffer.from(output).toString('base64');
+  return btoa(String.fromCharCode(...output));
 }
 
 export function encryptRail12306Password(password: string) {

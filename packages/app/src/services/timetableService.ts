@@ -1,7 +1,6 @@
 import { getDateKeyCN } from '@tripbox/shared';
 import { createCachedRequest } from './requestCache';
-import { isAndroidNative } from '../utils/platform';
-import { getApiRequestBase, requireApiRequestBase } from './apiRequestBase';
+import { requestCtrip } from './ctripService';
 
 /** Ctrip API 返回的经停站数据 */
 export interface TrainStop {
@@ -19,10 +18,6 @@ export interface TrainTimetableResult {
   trainNumber: string;
   stops: TrainStop[];
 }
-
-const API_URL = import.meta.env.DEV
-  ? '/ctrip-api/soa2/14674/json/getTrainStopTimeInfo'
-  : '/api/v1/proxy/trainStopTime';
 
 function getDepartDateInfo(departDate: string | Date) {
   // 使用 Asia/Shanghai 时区取日期键，避免设备本地时区导致日期偏移
@@ -44,26 +39,10 @@ async function requestTrainTimetable(
 ): Promise<TrainTimetableResult> {
   const { requestDate } = getDepartDateInfo(departDate);
 
-  let url = API_URL;
-  const headers: Record<string, string> = { 'Content-Type': 'application/json' };
-  if (!import.meta.env.DEV) {
-    const base = isAndroidNative() ? await requireApiRequestBase() : await getApiRequestBase();
-    url = `${base.baseUrl}${API_URL}`;
-    Object.assign(headers, base.headers);
-  }
-
-  const res = await fetch(url, {
-    method: 'POST',
-    headers,
-    body: JSON.stringify({
-      TrainNumber: trainNumber,
-      DepartDate: requestDate,
-    }),
-  });
-
-  if (!res.ok) throw new Error(`API error: ${res.status}`);
-
-  const data = await res.json();
+  const data = await requestCtrip<{
+    TrainNumber?: string;
+    StopList?: Record<string, unknown>[];
+  }>('trainStopTime', { TrainNumber: trainNumber, DepartDate: requestDate });
 
   if (!data.StopList || data.StopList.length === 0) {
     throw new Error('未找到时刻表数据');

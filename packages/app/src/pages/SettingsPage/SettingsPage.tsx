@@ -12,20 +12,23 @@ import {
   BellRing,
   CalendarDays,
   Database,
+  ScanLine,
   TrainFront,
 } from 'lucide-react';
 import { useState } from 'react';
 import { useHistory, useParams } from 'react-router-dom';
-import { getUserSettings } from '../../db/repositories/settingsRepo';
+import { readUserSettings } from '../../db/repositories/settingsRepo';
 import { SettingsFeedback, SettingsMenuButton } from './components';
 import Rail12306Section from './sections/Rail12306Section';
 import SaleReminderSection from './sections/SaleReminderSection';
+import { isAndroidNative } from '../../utils/platform';
+import LocalConfigSection from './sections/LocalConfigSection';
 import SyncSection from './sections/SyncSection';
 import './SettingsPage.css';
 
 declare const __APP_VERSION__: string;
 
-const SETTINGS_SECTIONS = ['12306', 'data', 'reminders'] as const;
+const SETTINGS_SECTIONS = ['12306', 'data', 'reminders', 'rail-account', 'ocr'] as const;
 
 type SettingsSection = typeof SETTINGS_SECTIONS[number];
 
@@ -42,7 +45,7 @@ const SettingsPage: React.FC = () => {
   const params = useParams<{ section?: string }>();
   const activeSection = normalizeSection(params.section);
 
-  const settings = useLiveQuery(() => getUserSettings(), []);
+  const settings = useLiveQuery(() => readUserSettings(), []);
 
   const [error, setError] = useState('');
 
@@ -80,6 +83,10 @@ const SettingsPage: React.FC = () => {
           onClick={() => history.push('/settings/12306')}
         />
 
+        {isAndroidNative() && (
+          <SettingsMenuButton icon={ScanLine} title="截图 OCR" onClick={() => history.push('/settings/ocr')} />
+        )}
+
         <SettingsMenuButton
           icon={Database}
           title="数据管理"
@@ -109,7 +116,16 @@ const SettingsPage: React.FC = () => {
     }
 
     if (activeSection === '12306') {
-      return <Rail12306Section />;
+      return <>
+        {isAndroidNative() && <SettingsMenuButton icon={TrainFront} title="本机 12306 账号" onClick={() => history.push('/settings/rail-account')} />}
+        <Rail12306Section />
+      </>;
+    }
+
+    if (activeSection === 'rail-account' || activeSection === 'ocr') {
+      return isAndroidNative()
+        ? <LocalConfigSection key={activeSection} kind={activeSection === 'ocr' ? 'ocr' : 'rail'} />
+        : renderRoot();
     }
 
     if (activeSection === 'data') {
@@ -125,7 +141,7 @@ const SettingsPage: React.FC = () => {
         <IonToolbar>
           {activeSection && (
             <IonButtons slot="start">
-              <IonButton onClick={() => history.replace('/settings')}>返回</IonButton>
+              <IonButton onClick={() => history.replace(activeSection === 'rail-account' ? '/settings/12306' : '/settings')}>返回</IonButton>
             </IonButtons>
           )}
           <IonTitle>{pageTitle}</IonTitle>

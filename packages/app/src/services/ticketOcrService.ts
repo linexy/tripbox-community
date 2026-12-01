@@ -1,3 +1,7 @@
+import { HttpError, OcrService } from '@tripbox/shared';
+import { localServices } from './localServices';
+import { postNativeJson } from './directHttp';
+import { isAndroidNative } from '../utils/platform';
 import type {
   AutoTicketOcrResult,
   FlightTicketOcrDraft,
@@ -209,8 +213,41 @@ function shouldRetryWithAggressiveCompression(errorInfo: OcrErrorInfo) {
   );
 }
 
-async function requestOcrResult<T>(path: string, file: File): Promise<T> {
-  const { baseUrl, headers } = await requireApiRequestBase('/api/v1/ocr');
+type OcrResults = {
+  train: TrainTicketOcrResult;
+  flight: FlightTicketOcrResult;
+  auto: AutoTicketOcrResult;
+};
+
+async function requestOcrResult<K extends keyof OcrResults>(path: K, file: File): Promise<OcrResults[K]> {
+  const local = isAndroidNative() ? await localServices.getConfig({ name: 'ocr' }) : null;
+  if (local?.endpoint && local.model) {
+    const endpoint = local.endpoint.endsWith('/chat/completions') ? local.endpoint : local.endpoint + '/chat/completions';
+    const service = new OcrService(async messages => {
+      const headers: Record<string, string> = { 'Content-Type': 'application/json' };
+      if (local.apiKey) headers.Authorization = 'Bearer ' + local.apiKey;
+      const data = await postNativeJson<{ choices?: { message?: { content?: string } }[] }>(
+        endpoint, headers, { model: local.model, messages, temperature: 0 }, 60000,
+      );
+      const content = data.choices?.[0]?.message?.content;
+      if (typeof content !== 'string' || !content.trim()) throw new Error('OCR 服务未返回识别结果');
+      return content;
+    });
+    const recognize: { [P in keyof OcrResults]: (image: string) => Promise<OcrResults[P]> } = {
+      train: image => service.recognizeTrainTicket(image),
+      flight: image => service.recognizeFlightTicket(image),
+      auto: image => service.recognizeAutoTicket(image),
+    };
+    try {
+      return await recognize[path](await compressImageToDataUrl(file));
+    } catch (error) {
+      if (!(error instanceof HttpError) || error.statusCode !== 413) throw error;
+      return recognize[path](await compressImageToDataUrl(file, { aggressive: true }));
+    }
+  }
+  const { baseUrl, headers } = await requireApiRequestBase('/api/v1/ocr', {
+    missingConfigMessage: isAndroidNative() ? '请先在设置中填写本机 OCR 配置，或连接已配置 OCR 的同步服务器' : undefined,
+  });
   let image = await compressImageToDataUrl(file);
 
   for (let attempt = 0; attempt < 2; attempt += 1) {
@@ -221,7 +258,7 @@ async function requestOcrResult<T>(path: string, file: File): Promise<T> {
     });
 
     if (response.ok) {
-      return await response.json() as T;
+      return await response.json() as OcrResults[K];
     }
 
     const errorInfo = await readErrorInfo(response, `OCR 识别失败: ${response.status}`);
@@ -237,13 +274,13 @@ async function requestOcrResult<T>(path: string, file: File): Promise<T> {
 }
 
 export async function recognizeTrainTicketByImage(file: File): Promise<TrainTicketOcrResult> {
-  return await requestOcrResult<TrainTicketOcrResult>('train', file);
+  return await requestOcrResult('train', file);
 }
 
 export async function recognizeFlightTicketByImage(file: File): Promise<FlightTicketOcrResult> {
-  return await requestOcrResult<FlightTicketOcrResult>('flight', file);
+  return await requestOcrResult('flight', file);
 }
 
 export async function recognizeAutoTicketByImage(file: File): Promise<AutoTicketOcrResult> {
-  return await requestOcrResult<AutoTicketOcrResult>('auto', file);
+  return await requestOcrResult('auto', file);
 }

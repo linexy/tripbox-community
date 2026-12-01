@@ -26,9 +26,9 @@ export function useCheckingPortUpdater(tickets: TrainTicket[] | undefined, enabl
       new Date(t.departureTime).getTime() > Date.now(),
   ) ?? [], [tickets]);
 
-  // 稳定的 key：id 排序后 join，避免 tickets 数组引用变化导致轮询定时器反复重建
+  // 切换车次或出发站后立即重新匹配站屏；写回检票口本身不重启轮询。
   const ticketKey = useMemo(
-    () => todayFutureTickets.map((t) => t.id).sort().join(','),
+    () => JSON.stringify(todayFutureTickets.map(t => [t.id, t.departureStation, t.trainNumber])),
     [todayFutureTickets],
   );
 

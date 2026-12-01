@@ -1,6 +1,5 @@
 import { createCachedRequest } from './requestCache';
-import { isAndroidNative } from '../utils/platform';
-import { getApiRequestBase, requireApiRequestBase } from './apiRequestBase';
+import { requestCtrip } from './ctripService';
 
 /** 出发大屏中的车次信息 */
 export interface StationTrainInfo {
@@ -15,55 +14,19 @@ export interface ArrivalTrainInfo {
   arrivalState: string;
 }
 
-const API_URL = import.meta.env.DEV
-  ? '/ctrip-api/soa2/24635/getScreenStationData'
-  : '/api/v1/proxy/stationScreen';
-
-const CTRIP_HEADERS: Record<string, string> = {
-  'Content-Type': 'application/x-www-form-urlencoded; charset=utf-8',
-  'cver': '1.0',
-  'lang': '01',
-  'sid': '8888',
-  'syscode': '09',
-};
-
-/** 构造大屏请求的 URL 与请求头(生产走服务端代理,需带鉴权) */
-async function buildScreenRequest(): Promise<{ url: string; headers: Record<string, string> }> {
-  if (import.meta.env.DEV) {
-    return { url: API_URL, headers: { ...CTRIP_HEADERS } };
-  }
-
-  const base = isAndroidNative() ? await requireApiRequestBase() : await getApiRequestBase();
-  return {
-    url: `${base.baseUrl}${API_URL}`,
-    headers: { ...CTRIP_HEADERS, ...base.headers },
-  };
-}
-
 /**
  * 获取出发大屏 (screenFlag=0)
  */
 async function requestStationScreen(stationName: string): Promise<StationTrainInfo[]> {
-  const body = new URLSearchParams();
-  body.append('stationName', stationName);
-  body.append('screenFlag', '0');
-
-  const { url, headers } = await buildScreenRequest();
-  const res = await fetch(url, {
-    method: 'POST',
-    headers,
-    body: body.toString(),
+  const data = await requestCtrip<{ stationWaitingScreens?: Partial<StationTrainInfo>[] }>('stationScreen', {
+    stationName, screenFlag: '0',
   });
-
-  if (!res.ok) throw new Error(`API error: ${res.status}`);
-
-  const data = await res.json();
   const screens = data.stationWaitingScreens ?? [];
 
-  return screens.map((item: Record<string, unknown>) => ({
-    trainNo: (item.trainNo as string) || '',
-    checkingPort: (item.checkingPort as string) || '',
-    waitingState: (item.waitingState as string) || '准点',
+  return screens.map((item) => ({
+    trainNo: item.trainNo || '',
+    checkingPort: item.checkingPort || '',
+    waitingState: item.waitingState || '准点',
   }));
 }
 
@@ -71,25 +34,14 @@ async function requestStationScreen(stationName: string): Promise<StationTrainIn
  * 获取到达大屏 (screenFlag=1)
  */
 async function requestArrivalScreen(stationName: string): Promise<ArrivalTrainInfo[]> {
-  const body = new URLSearchParams();
-  body.append('stationName', stationName);
-  body.append('screenFlag', '1');
-
-  const { url, headers } = await buildScreenRequest();
-  const res = await fetch(url, {
-    method: 'POST',
-    headers,
-    body: body.toString(),
+  const data = await requestCtrip<{ stationArrivalScreens?: Partial<ArrivalTrainInfo>[] }>('stationScreen', {
+    stationName, screenFlag: '1',
   });
-
-  if (!res.ok) throw new Error(`API error: ${res.status}`);
-
-  const data = await res.json();
   const screens = data.stationArrivalScreens ?? [];
 
-  return screens.map((item: Record<string, unknown>) => ({
-    trainNo: (item.trainNo as string) || '',
-    arrivalState: (item.arrivalState as string) || '正点',
+  return screens.map((item) => ({
+    trainNo: item.trainNo || '',
+    arrivalState: item.arrivalState || '正点',
   }));
 }
 

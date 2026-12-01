@@ -15,14 +15,14 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import { Database, Download, Upload } from 'lucide-react';
 import { useEffect, useRef, useState, type RefObject } from 'react';
 import type { UserSettings } from '@tripbox/shared';
-import { getUserSettings, saveUserSettings } from '../../../db/repositories/settingsRepo';
+import { readUserSettings, saveUserSettings } from '../../../db/repositories/settingsRepo';
 import { useSyncState } from '../../../hooks/useSyncState';
 import { runManualSync } from '../../../services/syncService';
 import { exportBackup, importBackup } from '../../../services/importExportService';
 import { SettingsBlock, SettingsFeedback, SettingsMenuButton } from '../components';
 
 const SyncSection: React.FC = () => {
-  const settings = useLiveQuery(() => getUserSettings(), []);
+  const settings = useLiveQuery(() => readUserSettings(), []);
   const syncState = useSyncState();
   const syncConfigured = Boolean(settings?.serverUrl?.trim() && settings.authToken?.trim());
 

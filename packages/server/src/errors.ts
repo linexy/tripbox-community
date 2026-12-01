@@ -1,14 +1,4 @@
-export class HttpError extends Error {
-  statusCode: number;
-  details?: unknown;
-
-  constructor(statusCode: number, message: string, details?: unknown) {
-    super(message);
-    this.name = 'HttpError';
-    this.statusCode = statusCode;
-    this.details = details;
-  }
-}
+export { HttpError } from '@tripbox/shared';
 
 export function isValidationError(error: unknown): error is Error & { issues: unknown[] } {
   // 说明：zod 不是 @tripbox/server 的直接依赖（仅 @tripbox/shared 依赖它，pnpm 严格隔离下无法

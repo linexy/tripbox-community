@@ -4,6 +4,7 @@ const config: CapacitorConfig = {
   appId: 'com.tripbox.community',
   appName: 'TripBox 社区版',
   webDir: 'dist',
+  loggingBehavior: 'none',
   server: {
     androidScheme: 'http',
     cleartext: true,

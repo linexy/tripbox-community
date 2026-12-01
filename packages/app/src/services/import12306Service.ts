@@ -1,5 +1,10 @@
+import type { Import12306OrderItem } from '@tripbox/shared';
+export type { Import12306OrderItem } from '@tripbox/shared';
+import { isAndroidNative } from '../utils/platform';
+import { getLocalRailConfig, localServices, railRequestFor, readLocalOrders } from './localServices';
+import { readUserSettings } from '../db/repositories/settingsRepo';
 import type { TrainSeatType, TrainTicket } from '@tripbox/shared';
-import { getTrainCategory, parseTrainTicket } from '@tripbox/shared';
+import { getTrainCategory, parseTrainTicket, sendRailSms, verifyRailSms } from '@tripbox/shared';
 import db from '../db/database';
 import { generateId, getDeviceId, nowISO } from '../db/helpers';
 import { readApiErrorMessage, requireApiRequestBase } from './apiRequestBase';
@@ -81,24 +86,6 @@ async function inferDistance(
   return request;
 }
 
-export interface Import12306OrderItem {
-  orderNumber: string;
-  orderDate: string | null;
-  passengerName: string | null;
-  trainNumber: string;
-  departureStation: string;
-  arrivalStation: string;
-  departureTime: string | null;
-  arrivalTime: string | null;
-  durationMinutes: number | null;
-  seatTypeName: string;
-  coachNumber: string | null;
-  seatNumber: string | null;
-  ticketPriceText: string | null;
-  ticketPrice: number | null;
-  status: string;
-}
-
 interface Import12306OrdersResponse {
   total: number;
   pageCount: number;
@@ -120,10 +107,7 @@ export interface Rail12306SessionStatus {
   id: string;
   username: string | null;
   authenticated: boolean;
-  createdAt: string;
-  updatedAt: string;
-  lastAuthenticatedAt: string | null;
-  expiresAt: string;
+
 }
 
 export interface Import12306Result {
@@ -300,11 +284,17 @@ function buildRescheduledTicket(existing: TrainTicket, item: Import12306OrderIte
 
 async function get12306ApiBaseAndHeaders() {
   return requireApiRequestBase('/api/v1/import/12306', {
-    missingConfigMessage: '请先配置同步服务器和认证 Token',
+    missingConfigMessage: isAndroidNative() ? '请先填写本机 12306 账号，或配置同步服务器和认证 Token' : undefined,
   });
 }
 
 export async function request12306SmsCode() {
+  const local = await getLocalRailConfig();
+  if (local) {
+    const session = await localServices.startRailSession();
+    const result = await sendRailSms(railRequestFor(session.id), local.username, local.identity);
+    return { ...result, sessionId: session.id };
+  }
   const { baseUrl, headers } = await get12306ApiBaseAndHeaders();
   const response = await fetch(`${baseUrl}/sms-code`, {
     method: 'POST',
@@ -320,6 +310,7 @@ export async function request12306SmsCode() {
 }
 
 export async function get12306SessionStatus(sessionId: string) {
+  if (sessionId.startsWith('android-')) return localServices.railStatus({ id: sessionId });
   const { baseUrl, headers } = await get12306ApiBaseAndHeaders();
   const response = await fetch(`${baseUrl}/session/${encodeURIComponent(sessionId)}`, {
     method: 'GET',
@@ -336,7 +327,8 @@ export async function get12306SessionStatus(sessionId: string) {
   return response.json() as Promise<Rail12306SessionStatus>;
 }
 
-export async function fetch12306RecentOrders(sessionId: string) {
+export async function fetch12306RecentOrders(sessionId: string): Promise<Import12306OrdersResponse> {
+  if (sessionId.startsWith('android-')) return readLocalOrders(sessionId);
   const { baseUrl, headers } = await get12306ApiBaseAndHeaders();
   const response = await fetch(`${baseUrl}/orders?sessionId=${encodeURIComponent(sessionId)}`, {
     method: 'GET',
@@ -353,8 +345,17 @@ export async function fetch12306RecentOrders(sessionId: string) {
   return response.json() as Promise<Import12306OrdersResponse>;
 }
 
-export async function sync12306OrdersWithSmsCode(sessionId: string, smsCode?: string): Promise<Import12306Result> {
-  const { baseUrl, headers, settings } = await get12306ApiBaseAndHeaders();
+async function getOrdersForImport(sessionId: string, smsCode?: string): Promise<Import12306OrdersResponse> {
+  if (sessionId.startsWith('android-')) {
+    const local = await getLocalRailConfig();
+    if (!local) throw new Error('请先保存本机 12306 账号');
+    const login = smsCode
+      ? await verifyRailSms(railRequestFor(sessionId), local.username, local.password, smsCode.trim())
+      : undefined;
+    const orders = await readLocalOrders(sessionId);
+    return { ...orders, login, session: await localServices.railStatus({ id: sessionId }) };
+  }
+  const { baseUrl, headers } = await get12306ApiBaseAndHeaders();
 
   const response = await fetch(`${baseUrl}/orders`, {
     method: 'POST',
@@ -370,8 +371,14 @@ export async function sync12306OrdersWithSmsCode(sessionId: string, smsCode?: st
     throw new Error(message);
   }
 
-  const payload = await response.json() as Import12306OrdersResponse;
+  return response.json();
+}
+
+export async function sync12306OrdersWithSmsCode(sessionId: string, smsCode?: string): Promise<Import12306Result> {
+  const payload = await getOrdersForImport(sessionId, smsCode);
+  const settings = await readUserSettings();
   const deviceId = getDeviceId();
+  const localImport = sessionId.startsWith('android-');
   const matchesPassenger = createPassengerFilter(settings.import12306PassengerName);
   const filteredItems = payload.items.filter((item) => matchesPassenger(item) && normalizeOrderNumber(item.orderNumber));
   const existingTickets = await db.trainTickets.filter((ticket) => ticket.deletedAt === null).toArray();
@@ -409,12 +416,10 @@ export async function sync12306OrdersWithSmsCode(sessionId: string, smsCode?: st
       }
 
       const latestItem = pickLatestOrderItem(activeItems);
-      const inferredDistance = await inferDistance(
-        latestItem.departureStation,
-        latestItem.arrivalStation,
-        knownDistances,
-        remoteDistanceCache,
-      );
+      const { departureStation, arrivalStation } = latestItem;
+      const inferredDistance = localImport
+        ? inferDistanceFromLocalHistory(departureStation, arrivalStation, knownDistances)
+        : await inferDistance(departureStation, arrivalStation, knownDistances, remoteDistanceCache);
       inferredDistanceByOrderNumber.set(orderNumber, inferredDistance);
     }),
   );
@@ -455,7 +460,7 @@ export async function sync12306OrdersWithSmsCode(sessionId: string, smsCode?: st
 
         const createdTicket = buildImportedTrainTicket(latestItem, deviceId, inferredDistance);
         await db.trainTickets.put(createdTicket);
-        if (createdTicket.distance != null) {
+        if (!localImport && createdTicket.distance != null) {
           const distanceKey = buildDistanceKey(createdTicket.departureStation, createdTicket.arrivalStation);
           if (distanceKey) {
             routeDistancesToSave.set(distanceKey, {
@@ -514,7 +519,7 @@ export async function sync12306OrdersWithSmsCode(sessionId: string, smsCode?: st
       }
 
       await db.trainTickets.put(nextTicket);
-      if (nextTicket.distance != null) {
+      if (!localImport && nextTicket.distance != null) {
         const distanceKey = buildDistanceKey(nextTicket.departureStation, nextTicket.arrivalStation);
         if (distanceKey) {
           routeDistancesToSave.set(distanceKey, {

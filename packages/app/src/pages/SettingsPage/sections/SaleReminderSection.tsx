@@ -8,7 +8,7 @@ import { Check, ChevronRight, PencilLine, Plus, X } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import type { UserSettings } from '@tripbox/shared';
 import { getCurrentDateKeyCN } from '@tripbox/shared';
-import { getUserSettings, saveUserSettings } from '../../../db/repositories/settingsRepo';
+import { readUserSettings, saveUserSettings } from '../../../db/repositories/settingsRepo';
 import {
   checkNotificationPermissionState,
   getNotificationPermissionState,
@@ -119,7 +119,7 @@ function isValidReminderTime(value: string) {
 }
 
 const SaleReminderSection: React.FC = () => {
-  const settings = useLiveQuery(() => getUserSettings(), []);
+  const settings = useLiveQuery(() => readUserSettings(), []);
 
   const [message, setMessage] = useState('');
   const [error, setError] = useState('');
