@@ -14,7 +14,7 @@ import { ticketsRouter } from './tickets.js';
 
 export const apiRouter: ExpressRouter = Router();
 
-const API_VERSION = '0.1.0';
+const API_VERSION = '0.2.0';
 
 apiRouter.get('/status', (req, res) => {
   // 未携带有效令牌时只暴露最小信息；带有效 Bearer token 才返回完整状态
