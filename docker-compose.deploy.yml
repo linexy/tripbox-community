@@ -1,0 +1,20 @@
+services:
+  tripbox-community:
+    image: ${TRIPBOX_COMMUNITY_IMAGE:-ghcr.io/linexy/tripbox-community:latest}
+    restart: unless-stopped
+    env_file:
+      - .env.production
+    # 若修改了 .env.production 中的 APP_PORT / SERVER_PORT，请搭配 --env-file .env.production 启动
+    ports:
+      - "127.0.0.1:${APP_PORT:-3100}:${SERVER_PORT:-3000}"
+    volumes:
+      - tripbox_community_data:/app/data
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:' + (process.env.SERVER_PORT || '3000') + '/health').then((res)=>{if(!res.ok)process.exit(1);}).catch(()=>process.exit(1));"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+volumes:
+  tripbox_community_data:

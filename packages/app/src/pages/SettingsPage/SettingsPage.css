@@ -1,0 +1,660 @@
+.settings-shell {
+  box-sizing: border-box;
+  min-height: 100%;
+  padding: 20px 16px 36px;
+}
+
+.settings-home,
+.settings-block {
+  margin: 0 auto 18px;
+  max-width: 760px;
+}
+
+.settings-reminder-toggle-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0 auto 18px;
+  max-width: 760px;
+  padding: 14px 18px;
+  background: var(--app-surface);
+  border: 1px solid var(--app-border-color);
+  border-radius: 20px;
+  box-shadow: 0 12px 36px rgba(15, 23, 42, 0.08);
+}
+
+.settings-reminder-toggle-card__title {
+  color: var(--app-text-strong);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.settings-reminder-toggle-card ion-toggle {
+  flex: 0 0 auto;
+}
+
+.settings-menu-card,
+.settings-block {
+  background: var(--app-surface);
+  border: 1px solid var(--app-border-color);
+  border-radius: 16px;
+  box-shadow: 0 12px 36px rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+}
+
+.settings-12306-primary {
+  margin: 0 auto 18px;
+  max-width: 760px;
+}
+
+.settings-12306-primary__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  padding: 8px 0 0;
+}
+
+.settings-12306-primary__actions ion-button {
+  margin: 0;
+}
+
+.settings-12306-primary__code {
+  margin: 14px auto 0;
+  max-width: 360px;
+  --background: transparent;
+}
+
+.settings-12306-primary__hint {
+  margin: 10px auto 0;
+  max-width: 360px;
+  color: var(--app-text-muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.settings-menu-item {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 14px;
+  padding: 18px 20px;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--app-border-color);
+  color: var(--app-text-body);
+  text-align: left;
+}
+
+.settings-menu-item:last-child {
+  border-bottom: 0;
+}
+
+.settings-menu-item:disabled {
+  opacity: 0.62;
+}
+
+.settings-menu-item__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background: transparent;
+  color: var(--app-text-strong);
+  flex: 0 0 auto;
+}
+
+.settings-menu-item__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.settings-menu-item__content strong {
+  color: var(--app-text-strong);
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.settings-block__header {
+  padding: 22px 22px 14px;
+}
+
+.settings-block__header h2 {
+  margin: 0;
+  color: var(--app-text-strong);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.settings-block__header p {
+  margin: 8px 0 0;
+  color: var(--app-text-muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.settings-block__body {
+  padding: 0 16px 18px;
+}
+
+.settings-block__body ion-item {
+  --background: transparent;
+  --border-color: var(--app-border-color);
+  --color: var(--ion-text-color, #1f2937);
+  --padding-start: 8px;
+  --inner-padding-end: 8px;
+  --highlight-color-focused: var(--ion-color-primary);
+}
+
+.settings-block__body ion-label {
+  color: var(--ion-text-color, #1f2937);
+}
+
+.settings-feedback {
+  margin: 0 auto 14px;
+  max-width: 760px;
+  padding: 13px 16px;
+  border-radius: 18px;
+}
+
+.settings-feedback p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.settings-feedback--success {
+  background: rgba(34, 197, 94, 0.08);
+  border: 1px solid rgba(34, 197, 94, 0.16);
+}
+
+.settings-feedback--error {
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.16);
+}
+
+.settings-version {
+  margin: 12px auto 0;
+  max-width: 760px;
+  padding: 0 8px;
+  color: var(--app-text-faint);
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.settings-note-card {
+  margin: 12px 8px 0;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: var(--app-surface-soft);
+  color: var(--app-text-body);
+  font-size: 14px;
+  line-height: 1.6;
+  border: 1px solid var(--app-border-color);
+}
+
+.settings-note-card p {
+  margin: 0 0 6px;
+}
+
+.settings-note-card p:last-child {
+  margin-bottom: 0;
+}
+
+.settings-order-list {
+  display: grid;
+  gap: 12px;
+  padding: 8px;
+}
+
+.settings-order-card {
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: var(--app-surface-soft);
+  border: 1px solid var(--app-border-color);
+}
+
+.settings-order-card__date {
+  color: var(--ion-color-primary);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.settings-order-card__main {
+  min-width: 0;
+}
+
+.settings-order-card__row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  color: var(--app-text-strong);
+}
+
+.settings-order-card__row strong {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.settings-order-card__row span {
+  color: var(--app-text-muted);
+  font-size: 13px;
+}
+
+.settings-order-card__route {
+  margin-top: 6px;
+  color: var(--app-text-body);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.settings-order-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-top: 8px;
+  color: var(--app-text-muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.settings-sale-list {
+  display: grid;
+  gap: 0;
+  padding: 2px 4px 0;
+}
+
+.settings-sale-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 10px;
+  border-bottom: 1px solid var(--app-border-color);
+}
+
+.settings-sale-card__main {
+  flex: 1;
+  min-width: 0;
+}
+
+.settings-sale-card__title {
+  color: var(--app-text-strong);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.settings-sale-card__meta {
+  margin-top: 4px;
+  color: var(--app-text-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.settings-sale-card__action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--app-highlight-primary);
+  color: var(--ion-color-primary);
+}
+
+.settings-sale-add {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 18px 8px 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ion-color-primary);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.settings-modal {
+  --background: var(--ion-background-color);
+}
+
+.settings-modal__body {
+  padding: 20px 16px 28px;
+}
+
+.settings-sale-modal-sheet {
+  --background: transparent;
+}
+
+.settings-sale-modal-sheet::part(backdrop) {
+  background: var(--app-overlay);
+  opacity: 1;
+}
+
+.settings-sale-modal-sheet::part(content) {
+  border-radius: 28px 28px 0 0;
+  background: var(--ion-background-color);
+  box-shadow: 0 -18px 36px rgba(15, 23, 42, 0.14);
+}
+
+.settings-sale-modal {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.settings-sale-modal__shell {
+  width: 100%;
+  height: 100%;
+  padding: 14px 18px 28px;
+  background: var(--ion-background-color);
+  overflow-y: auto;
+}
+
+.settings-sale-modal__header {
+  display: grid;
+  grid-template-columns: 64px 1fr 64px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.settings-sale-modal__header h2 {
+  margin: 0;
+  color: var(--app-text-strong);
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.settings-sale-modal__icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border: 1px solid var(--app-border-color);
+  border-radius: 50%;
+  background: var(--app-surface-elevated);
+  color: var(--app-text-strong);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+}
+
+.settings-sale-modal__icon-button:disabled {
+  opacity: 0.5;
+}
+
+.settings-sale-modal__icon-button--confirm {
+  color: #9ca3af;
+}
+
+.settings-sale-modal__card {
+  padding: 18px 18px 16px;
+  border-radius: 28px;
+  background: var(--app-surface-elevated);
+  border: 1px solid var(--app-border-color);
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.06);
+}
+
+.settings-sale-modal__row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 4px;
+  border-bottom: 1px solid var(--app-border-color);
+}
+
+.settings-sale-modal__row--inline {
+  gap: 12px;
+  flex-wrap: nowrap;
+}
+
+.settings-sale-modal__date-field {
+  position: relative;
+}
+
+.settings-sale-modal__date-field.expanded {
+  z-index: 4;
+}
+
+.settings-sale-modal__label {
+  flex: 0 0 92px;
+  color: var(--app-text-strong);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.settings-sale-modal__label--inline {
+  flex: 0 0 auto;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.settings-sale-modal__inline-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  flex: 1;
+}
+
+.settings-sale-modal__inline-field--time {
+  flex: 0 0 150px;
+}
+
+.settings-sale-modal__picker-button,
+.settings-sale-modal__text-input {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 40px;
+  min-width: 0;
+  flex: 1;
+  padding: 0 14px;
+  border: 1px solid var(--app-border-strong);
+  border-radius: 6px;
+  background: var(--app-surface);
+  color: var(--app-text-strong);
+  font-size: 16px;
+  font-weight: 600;
+  box-sizing: border-box;
+}
+
+.settings-sale-modal__picker-button {
+  width: 100%;
+  justify-content: space-between;
+  gap: 12px;
+  appearance: none;
+  outline: none;
+}
+
+.settings-sale-modal__picker-chevron {
+  flex: 0 0 auto;
+  transition: transform 160ms ease;
+}
+
+.settings-sale-modal__picker-chevron.expanded {
+  transform: rotate(90deg);
+}
+
+.settings-sale-modal__calendar-popover {
+  position: absolute;
+  top: calc(100% - 16px);
+  right: 4px;
+  width: 250px;
+  height: 250px;
+  border: 1px solid var(--app-border-color);
+  border-radius: 16px;
+  background: var(--app-surface-elevated);
+  box-shadow: 0 18px 42px rgba(15, 23, 42, 0.16);
+  overflow: hidden;
+}
+
+.settings-sale-modal__calendar-popover ion-datetime {
+  --background: transparent;
+  --background-rgb: var(--ion-background-color-rgb);
+  --title-color: var(--app-text-strong);
+  --wheel-highlight-background: var(--app-highlight-primary);
+  --border-color: transparent;
+  width: 286px;
+  border-radius: 14px;
+  background: var(--app-surface-soft);
+  padding-bottom: 0;
+  font-size: 15px;
+  transform: scale(0.86);
+  transform-origin: top left;
+}
+
+.settings-sale-modal__calendar-popover ion-datetime::part(month-year-button) {
+  font-size: 16px;
+}
+
+.settings-sale-modal__calendar-popover ion-datetime::part(calendar-day) {
+  width: 24px;
+  height: 24px;
+  font-size: 14px;
+}
+
+.settings-sale-modal__calendar-popover ion-datetime::part(calendar-day active) {
+  width: 24px;
+  height: 24px;
+  font-size: 14px;
+}
+
+.settings-sale-modal__calendar-popover ion-datetime::part(calendar-day today) {
+  width: 24px;
+  height: 24px;
+  font-size: 14px;
+}
+
+.settings-sale-modal__calendar-popover ion-datetime::part(calendar-day-header) {
+  font-size: 12px;
+}
+
+.settings-sale-modal__time-input {
+  min-height: 40px;
+  min-width: 0;
+  flex: 1;
+  padding: 0 14px;
+  border: 1px solid var(--app-border-strong);
+  border-radius: 6px;
+  background: var(--app-surface);
+  color: var(--app-text-strong);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  box-sizing: border-box;
+  appearance: none;
+  outline: none;
+  text-align: center;
+}
+
+.settings-sale-modal__time-input::placeholder {
+  color: var(--app-text-faint);
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.settings-sale-modal__text-input {
+  appearance: none;
+  outline: none;
+}
+
+.settings-sale-modal__text-input::placeholder {
+  color: var(--app-text-faint);
+  font-weight: 500;
+}
+
+.settings-sale-modal__delete {
+  display: block;
+  margin: 18px auto 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #ef4444;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .settings-shell {
+    padding: 16px 12px 28px;
+  }
+
+  .settings-menu-item {
+    padding: 16px 18px;
+  }
+
+  .settings-menu-item__content strong {
+    font-size: 16px;
+  }
+
+  .settings-order-card {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .settings-sale-modal__header {
+    grid-template-columns: 56px 1fr 56px;
+  }
+
+  .settings-sale-modal__icon-button {
+    width: 52px;
+    height: 52px;
+  }
+
+  .settings-sale-modal__row {
+    gap: 10px;
+  }
+
+  .settings-sale-modal__row--inline {
+    align-items: center;
+    flex-wrap: nowrap;
+  }
+
+  .settings-sale-modal__label {
+    flex-basis: 84px;
+    font-size: 15px;
+  }
+
+  .settings-sale-modal__label--inline {
+    flex-basis: auto;
+    font-size: 14px;
+  }
+
+  .settings-sale-modal__inline-field {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .settings-sale-modal__inline-field--time {
+    flex: 0 0 150px;
+  }
+
+  .settings-sale-modal__picker-button,
+  .settings-sale-modal__text-input {
+    font-size: 15px;
+  }
+
+  .settings-sale-modal__calendar-popover {
+    width: 250px;
+    height: 250px;
+    left: auto;
+    right: 4px;
+  }
+}

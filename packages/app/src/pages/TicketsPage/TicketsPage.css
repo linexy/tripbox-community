@@ -1,0 +1,188 @@
+.tickets-layout {
+  min-height: 100%;
+  padding-bottom: 96px;
+}
+
+.tickets-controls-shell {
+  padding: 0 25px;
+}
+
+.tickets-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 4px;
+}
+
+.tickets-controls ion-searchbar {
+  flex: 1;
+  --padding-start: 0;
+  --padding-end: 0;
+  min-height: 36px;
+  padding: 0 !important;
+}
+
+.tickets-list {
+  padding-bottom: 12px;
+}
+
+.timeline-container {
+  position: relative;
+  padding: 0 16px 0 10px;
+}
+
+.timeline-line {
+  position: absolute;
+  top: 10px;
+  bottom: 0;
+  left: 38px;
+  width: 1px;
+  background-image: linear-gradient(#b9c0cb 50%, transparent 50%);
+  background-size: 2px 6px;
+  z-index: 1;
+}
+
+.tickets-virtuoso {
+  position: relative;
+  z-index: 3;
+}
+
+.timeline-item {
+  display: flex;
+  align-items: stretch;
+  margin-bottom: 8px;
+}
+
+.timeline-date-section {
+  position: relative;
+  width: 56px;
+  flex-shrink: 0;
+  padding-top: 10px;
+}
+
+.timeline-date-badge {
+  position: sticky;
+  top: 70px;
+  z-index: 4;
+  width: 56px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6px 0;
+  line-height: 1.1;
+  background: var(--ion-background-color, #fff);
+}
+
+.timeline-dot {
+  position: absolute;
+  left: 28px;
+  top: 20px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--ion-color-primary);
+  border: 2px solid var(--ion-background-color, #fff);
+  transform: translateX(-50%);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.timeline-date {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--app-text-strong);
+  line-height: 1.2;
+}
+
+.timeline-year {
+  font-size: 11px;
+  color: var(--ion-color-medium);
+  line-height: 1.2;
+  margin-top: 1px;
+}
+
+.timeline-content {
+  flex: 1;
+  min-width: 0;
+  z-index: 5;
+}
+
+.tickets-row {
+  margin-bottom: 10px;
+}
+
+.tickets-row-card {
+  flex: 1;
+  min-width: 0;
+}
+
+.tickets-row-card .swipe-container {
+  margin: 12px 10px 12px 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.tickets-row-card .upcoming-card {
+  margin: 0;
+  box-shadow: none;
+}
+
+.tickets-state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 48px;
+}
+
+.tickets-state-empty {
+  flex-direction: column;
+  margin-top: 20%;
+  text-align: center;
+}
+
+.tickets-state-empty h2 {
+  color: var(--ion-text-color);
+  opacity: 0.5;
+  margin: 0;
+}
+
+.tickets-state-empty p {
+  color: var(--ion-text-color);
+  opacity: 0.4;
+  margin: 8px 0 0;
+}
+
+.swipe-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.swipe-actions {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  display: flex;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.swipe-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  border: none;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.swipe-btn-edit {
+  background: var(--ion-color-primary, #3880ff);
+}
+
+.swipe-btn-delete {
+  background: var(--ion-color-danger, #eb445a);
+}

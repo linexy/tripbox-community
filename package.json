@@ -1,0 +1,27 @@
+{
+  "name": "tripbox",
+  "private": true,
+  "version": "0.1.0",
+  "description": "出行车票收集与行程提醒 PWA 应用",
+  "scripts": {
+    "dev": "pnpm --parallel --filter @tripbox/app --filter @tripbox/server run dev",
+    "dev:app": "pnpm --filter @tripbox/app run dev",
+    "dev:server": "pnpm --filter @tripbox/server run dev",
+    "build": "pnpm -r --filter @tripbox/shared --filter @tripbox/app --filter @tripbox/server run build",
+    "build:shared": "pnpm --filter @tripbox/shared run build",
+    "build:app": "pnpm --filter @tripbox/app run build",
+    "build:server": "pnpm --filter @tripbox/server run build",
+    "lint": "pnpm -r --if-present run lint",
+    "typecheck": "pnpm -r run typecheck",
+    "verify": "pnpm --filter @tripbox/shared run build && pnpm -r run typecheck && pnpm -r --if-present run lint && pnpm -r --filter @tripbox/app --filter @tripbox/server run build",
+    "android:sync": "pnpm --filter @tripbox/shared run build && pnpm --filter @tripbox/app run cap:sync"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}

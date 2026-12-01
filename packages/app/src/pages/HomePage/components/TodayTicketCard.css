@@ -1,0 +1,720 @@
+/* ===== Real Ticket Card (仿真实车票) ===== */
+.real-ticket {
+  margin: 12px 25px;
+  border-radius: 12px;
+  background: #c9e7e9;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+@media (prefers-color-scheme: dark) {
+  .real-ticket {
+    background: #d6eef0;
+  }
+
+  .real-ticket-station,
+  .real-ticket-time,
+  .real-ticket-number-box span,
+  .real-ticket-dur-dist,
+  .real-ticket-seat,
+  .flight-real-ticket .real-ticket-time {
+    color: #334155;
+  }
+}
+
+.real-ticket:active {
+  box-shadow: 0 2px 16px rgba(56, 128, 255, 0.15);
+}
+
+/* Header row: order + train type */
+.real-ticket-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px 0;
+}
+
+.real-ticket-order {
+  font-size: 16px;
+  font-weight: 700;
+  color: #e53935;
+  font-family: 'SF Mono', 'Menlo', 'Consolas', monospace;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.real-ticket-train-type {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1f2937;
+  font-family: 'SF Mono', 'Menlo', 'Consolas', monospace;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  white-space: nowrap;
+}
+
+.real-ticket-train-type.clickable {
+  cursor: pointer;
+}
+
+.real-ticket-train-type.empty {
+  pointer-events: none;
+}
+
+/* Date */
+.real-ticket-date {
+  padding: 4px 16px 8px;
+  font-size: 16px;
+  color: #1f2937;
+}
+
+/* Route section */
+.real-ticket-route {
+  display: flex;
+  align-items: flex-start;
+  padding: 0 16px 12px;
+  position: relative;
+  z-index: 1;
+}
+
+.real-ticket-endpoint {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 72px;
+}
+
+.real-ticket-station {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.real-ticket-time {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f4fa8;
+  margin-top: 4px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Center: train number box + arrow + duration */
+.real-ticket-center {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 4px;
+  gap: 2px;
+}
+
+.real-ticket-number-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.real-ticket-number-box span {
+  font-size: 16px;
+  font-weight: 800;
+  color: #0f4fa8;
+  letter-spacing: 0.5px;
+}
+
+.real-ticket-arrow {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 0 4px;
+}
+
+.real-ticket-arrow-line {
+  flex: 1;
+  height: 1px;
+  background: #333;
+}
+
+.real-ticket-arrow-head {
+  width: 0;
+  height: 0;
+  border-left: 6px solid #333;
+  border-top: 4px solid transparent;
+  border-bottom: 4px solid transparent;
+}
+
+.real-ticket-dur-dist {
+  font-size: 14px;
+  color: #333;
+  margin-top: 2px;
+}
+
+/* Seat + price row */
+.real-ticket-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 16px 6px;
+  position: relative;
+  z-index: 1;
+}
+
+.real-ticket-seat {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.real-ticket-price {
+  font-size: 16px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+/* Checking port + Status row */
+.real-ticket-status-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 16px 10px;
+  position: relative;
+  z-index: 1;
+  min-height: 24px;
+}
+
+.real-ticket-checking {
+  font-size: 14px;
+  color: #333;
+}
+
+/* ===== Status badge ===== */
+.real-ticket-status {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 10px;
+  line-height: 1.4;
+}
+
+.status-normal {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status-delay {
+  background: #fbe9e7;
+  color: #d32f2f;
+}
+
+.status-checking {
+  background: #fff3e0;
+  color: #e65100;
+  animation: status-pulse 1.5s ease-in-out infinite;
+}
+
+.status-running {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+@keyframes status-pulse {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.6;
+  }
+}
+
+/* ===== Progress bar (running state) ===== */
+.real-ticket-progress {
+  position: relative;
+  z-index: 1;
+}
+
+.real-ticket-progress-track {
+  position: relative;
+  height: 3px;
+  background: rgba(0, 0, 0, 0.08);
+  overflow: visible;
+}
+
+.real-ticket-progress-fill {
+  height: 100%;
+  background: #e53b37;
+  transition: width 1s ease;
+}
+
+.real-ticket-progress-dot {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 6px;
+  height: 6px;
+  background: #e53b37;
+  border-radius: 50%;
+  transition: left 1s ease;
+}
+
+/* Bottom banner */
+.real-ticket-banner {
+  background: #57b9f0;
+  color: #fff;
+  text-align: center;
+  padding: 4px 16px;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+/* Flight variant colors */
+.flight-real-ticket {
+  background: linear-gradient(180deg, #f7f8fb 0%, #eef1f6 100%);
+  border: 2px solid rgba(31, 41, 55, 0.7);
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.14);
+}
+
+.flight-real-ticket .real-ticket-time {
+  color: #1f2937;
+}
+
+.flight-boarding-ticket {
+  margin: 12px 16px;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.flight-ticket-shell {
+  padding: 16px 16px 14px;
+  color: #1f2937;
+}
+
+.flight-ticket-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.flight-airline-block {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.flight-airline-logo,
+.flight-airline-badge {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  flex: 0 0 auto;
+}
+
+.flight-airline-logo {
+  display: block;
+  object-fit: contain;
+  padding: 3px;
+}
+
+.flight-airline-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0b79d0 0%, #0a5aa8 100%);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.flight-airline-texts {
+  min-width: 0;
+}
+
+.flight-airline-name {
+  display: block;
+  font-size: 26px;
+  line-height: 1.2;
+  font-weight: 800;
+  color: #202939;
+}
+
+.flight-ticket-number-block {
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 auto;
+}
+
+.flight-ticket-number-label {
+  font-size: 12px;
+  line-height: 1.2;
+  color: #6b7280;
+}
+
+.flight-ticket-number-value {
+  font-size: 16px;
+  padding-top: 4px;
+  line-height: 1.1;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: #30394a;
+}
+
+.flight-route-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(120px, 1.1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  row-gap: 2px;
+}
+
+.flight-airport-block {
+  display: flex;
+  justify-content: center;
+  min-width: 0;
+}
+
+.flight-airport-block.align-left {
+  text-align: center;
+}
+
+.flight-airport-block.align-right {
+  text-align: center;
+}
+
+.flight-airport-code {
+  font-size: 34px;
+  line-height: 1;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  color: #1282e0;
+}
+
+.flight-airport-name-wrap {
+  min-width: 0;
+}
+
+.flight-airport-name-wrap.align-left {
+  text-align: center;
+}
+
+.flight-airport-name-wrap.align-right {
+  text-align: center;
+}
+
+.flight-airport-name-spacer {
+  min-width: 0;
+}
+
+.flight-airport-name {
+  font-size: 16px;
+  line-height: 1.2;
+  font-weight: 500;
+  color: #30394a;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.flight-route-track {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: 100%;
+  min-width: 0;
+}
+
+.flight-route-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 999px;
+  background: #2f3542;
+  flex: 0 0 auto;
+}
+
+.flight-route-line {
+  width: auto;
+  min-width: 18px;
+  height: 1px;
+  background-image: repeating-linear-gradient(to right, #3a4250 0 3px, transparent 3px 6px);
+  flex: 1 1 auto;
+}
+
+.flight-route-plane {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  border: 1.5px solid #333;
+  background: #fff;
+  color: #333;
+  font-size: 15px;
+  line-height: 1;
+  flex: 0 0 auto;
+}
+
+.flight-route-plane.dark {
+  background: transparent;
+  border-color: transparent;
+  color: #111827;
+  font-size: 22px;
+  width: 28px;
+}
+
+.flight-ticket-metrics {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.flight-metric-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(56px, 0.72fr) minmax(72px, 0.88fr);
+  gap: 16px;
+}
+
+.flight-metric-row-main {
+  grid-template-columns: minmax(0, 1.2fr) minmax(56px, 0.72fr) minmax(72px, 0.88fr);
+}
+
+.flight-metric-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.flight-metric-spacer {
+  min-width: 0;
+}
+
+.flight-metric-card.align-center {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.flight-metric-card.no-wrap .flight-metric-label,
+.flight-metric-card.no-wrap .flight-metric-value {
+  white-space: nowrap;
+}
+
+.flight-metric-label {
+  font-size: 12px;
+  line-height: 1.2;
+  color: #6b7280;
+  text-transform: none;
+}
+
+.flight-metric-value {
+  margin-top: 3px;
+  font-size: 16px;
+  line-height: 1.2;
+  font-weight: 800;
+  color: #1f2937;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.flight-time-row {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 10px;
+}
+
+.flight-time-value {
+  font-size: 24px;
+  line-height: 1;
+  font-weight: 900;
+  color: #1f2937;
+  font-variant-numeric: tabular-nums;
+}
+
+.flight-time-track-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+}
+
+.flight-route-track.time-track {
+  width: 100%;
+  min-width: 0;
+}
+
+.flight-route-track.time-track .flight-route-line {
+  flex: 1 1 auto;
+  width: auto;
+}
+
+.flight-duration-text {
+  margin-top: 4px;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #6b7280;
+}
+
+.flight-ticket-footer-code {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #333;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 420px) {
+  .flight-ticket-shell {
+    padding: 14px 14px 12px;
+  }
+
+  .flight-ticket-number-value {
+    font-size: 20px;
+  }
+
+  .flight-airport-code {
+    font-size: 30px;
+  }
+
+  .flight-airport-name {
+    font-size: 14px;
+  }
+
+  .flight-route-row {
+    gap: 8px;
+    row-gap: 6px;
+  }
+
+  .flight-ticket-metrics {
+    gap: 8px;
+  }
+
+  .flight-metric-row {
+    grid-template-columns: minmax(0, 1.18fr) minmax(52px, 0.7fr) minmax(68px, 0.82fr);
+    gap: 12px;
+  }
+
+  .flight-metric-value {
+    font-size: 14px;
+  }
+
+  .flight-time-value {
+    font-size: 22px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .flight-real-ticket {
+    background: linear-gradient(180deg, #f7f8fb 0%, #eef1f6 100%);
+    border-color: rgba(31, 41, 55, 0.82);
+  }
+
+  .flight-ticket-shell,
+  .flight-airline-name,
+  .flight-ticket-number-value,
+  .flight-metric-value,
+  .flight-time-value,
+  .flight-airport-name {
+    color: #1f2937;
+  }
+}
+
+.train-type-image-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(15, 23, 42, 0.28);
+  backdrop-filter: blur(6px);
+}
+
+.train-type-image-sheet {
+  position: relative;
+  max-height: 80vh;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.86);
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.18);
+}
+
+.train-type-image-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.08);
+  color: #0f172a;
+}
+
+.train-type-image {
+  display: block;
+  width: 100%;
+  max-height: 80vh;
+  height: auto;
+  border-radius: 18px;
+  object-fit: contain;
+}
+
+.train-type-image-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
+  min-width: 320px;
+  color: var(--app-text-muted);
+  font-size: 15px;
+  text-align: center;
+}
+
+@media (max-width: 389px) {
+  .real-ticket,
+  .flight-boarding-ticket {
+    margin: 10px 14px;
+  }
+
+  .real-ticket-order,
+  .real-ticket-train-type,
+  .real-ticket-date {
+    font-size: 14px;
+  }
+
+  .real-ticket-station {
+    font-size: 19px;
+  }
+
+  .real-ticket-time {
+    font-size: 18px;
+  }
+
+  .flight-airline-name {
+    font-size: 22px;
+  }
+
+  .flight-airport-code {
+    font-size: 27px;
+  }
+
+  .flight-time-value {
+    font-size: 20px;
+  }
+}

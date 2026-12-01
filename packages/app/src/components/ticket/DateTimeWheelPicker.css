@@ -1,0 +1,130 @@
+.dt-wheel {
+  display: flex;
+  flex-direction: column;
+  user-select: none;
+  -webkit-user-select: none;
+  background: var(--app-surface);
+  color: var(--app-text-body);
+  overflow: hidden;
+}
+
+.dt-wheel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  border-bottom: 0.5px solid var(--app-border-color);
+  flex-shrink: 0;
+  background: var(--app-surface);
+}
+
+.dt-wheel-btn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  color: var(--ion-color-primary);
+  cursor: pointer;
+  padding: 0;
+  min-width: 44px;
+}
+
+.dt-wheel-cancel {
+  text-align: left;
+}
+
+.dt-wheel-confirm {
+  text-align: right;
+  font-weight: 600;
+}
+
+.dt-wheel-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ion-text-color);
+}
+
+/* ---- wheel body (columns container) ---- */
+.dt-wheel-body {
+  position: relative;
+  display: flex;
+  overflow: hidden;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+}
+
+/* ---- highlight bar ---- */
+.dt-wheel-highlight {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  background: var(--app-highlight);
+  border-radius: 8px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ---- gradient masks ---- */
+.dt-wheel-mask {
+  position: absolute;
+  left: 0;
+  right: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.dt-wheel-mask-top {
+  top: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(var(--app-wheel-mask-rgb), 0.95) 0%,
+    rgba(var(--app-wheel-mask-rgb), 0.7) 33%,
+    rgba(var(--app-wheel-mask-rgb), 0.35) 66%,
+    transparent 100%
+  );
+}
+
+.dt-wheel-mask-bottom {
+  bottom: 0;
+  background: linear-gradient(
+    to top,
+    rgba(var(--app-wheel-mask-rgb), 0.95) 0%,
+    rgba(var(--app-wheel-mask-rgb), 0.7) 33%,
+    rgba(var(--app-wheel-mask-rgb), 0.35) 66%,
+    transparent 100%
+  );
+}
+
+/* ---- individual column ---- */
+.wheel-col {
+  flex: 1;
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+  -webkit-overflow-scrolling: touch;
+  position: relative;
+  z-index: 1;
+  overscroll-behavior-y: contain;
+  touch-action: pan-y;
+}
+
+/* hide scrollbar */
+.wheel-col::-webkit-scrollbar {
+  display: none;
+}
+
+.wheel-col {
+  scrollbar-width: none;
+}
+
+.wheel-spacer {
+  flex-shrink: 0;
+}
+
+.wheel-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  scroll-snap-align: center;
+  font-size: 17px;
+  color: var(--ion-text-color, #333);
+  font-variant-numeric: tabular-nums;
+}

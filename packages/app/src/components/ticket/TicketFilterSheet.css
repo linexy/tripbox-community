@@ -1,0 +1,57 @@
+.filter-sheet-header ion-toolbar {
+  --background: var(--app-surface);
+  --color: var(--app-text-strong);
+}
+
+.filter-sheet-body {
+  padding: 10px 20px;
+  background: var(--ion-background-color);
+}
+
+/* Section */
+.filter-section {
+  margin-bottom: 22px;
+}
+
+.filter-section-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ion-text-color);
+  margin-bottom: 12px;
+}
+
+/* Pills grid */
+.filter-pills {
+  display: grid;
+  gap: 10px;
+}
+
+.filter-pills-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.filter-pills-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.filter-pill {
+  padding: 8px 0;
+  border-radius: 20px;
+  border: 1px solid var(--app-border-color);
+  background: var(--app-surface);
+  color: var(--app-text-body);
+  font-size: 14px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.filter-pill.active {
+  background: var(--ion-color-primary);
+  border-color: var(--ion-color-primary);
+  color: #fff;
+}
+
+.filter-pill-more {
+  color: var(--ion-color-primary);
+}

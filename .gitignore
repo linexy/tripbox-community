@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+packages/server/data/
+/data/
+*.db-wal
+*.db-shm
+rail12306-sessions.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Coverage
+coverage/
+
+# Temp
+.tmp/
+tmp/
+
+.claude/
+.codex-runtime/
+
+# Firebase service account credentials
+*-firebase-adminsdk-*.json

@@ -1,0 +1,282 @@
+.ticket-form {
+  padding: 16px;
+}
+
+/* ── Hero Card ── */
+.ticket-form-hero {
+  background: var(--app-surface);
+  border: 1px solid var(--app-border-color);
+  border-radius: 16px;
+  padding: 22px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.ticket-form-hero-station {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.ticket-form-hero-station input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--app-text-strong);
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+  width: 100%;
+  padding: 4px 0;
+  border-bottom: 1.5px solid var(--app-border-strong);
+}
+
+.ticket-form-hero-station input::placeholder {
+  color: var(--app-text-faint);
+}
+
+.ticket-form-input-error {
+  color: #d32f2f !important;
+  border-color: #d32f2f !important;
+}
+
+.ticket-form-hero-station label {
+  font-size: 12px;
+  color: var(--app-text-muted);
+}
+
+.ticket-form-hero-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  border: 1px solid var(--app-border-color);
+  background: var(--app-surface-soft);
+  color: var(--app-text-body);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Section Card ── */
+.ticket-form-section {
+  background: var(--ion-card-background, #fff);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* ── Field Row ── */
+.ticket-form-row {
+  display: flex;
+  align-items: center;
+  padding: 14px 16px;
+  gap: 12px;
+  border-bottom: 1px solid var(--ion-color-light, #f0f0f0);
+  cursor: pointer;
+}
+
+.ticket-form-row:last-child {
+  border-bottom: none;
+}
+
+.ticket-form-row.has-error {
+  background: rgba(211, 47, 47, 0.04);
+}
+
+.ticket-form-row-icon {
+  font-size: 20px;
+  color: var(--ion-color-medium);
+  flex-shrink: 0;
+  width: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ticket-form-row-label {
+  font-size: 15px;
+  color: var(--ion-text-color);
+  white-space: nowrap;
+  min-width: 64px;
+}
+
+.ticket-form-row-value {
+  flex: 1;
+  text-align: right;
+  font-size: 15px;
+  color: var(--ion-text-color);
+}
+
+.ticket-form-row-value input {
+  width: 100%;
+  text-align: right;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 15px;
+  color: var(--ion-text-color);
+  padding: 0;
+}
+
+.ticket-form-row-value input::placeholder {
+  color: var(--ion-color-medium);
+  opacity: 0.7;
+}
+
+.ticket-form-row-placeholder {
+  color: var(--ion-color-medium);
+  opacity: 0.7;
+}
+
+.ticket-form-row-chevron {
+  font-size: 16px;
+  color: var(--ion-color-medium);
+  opacity: 0.5;
+  flex-shrink: 0;
+}
+
+/* ── Collapsible Details ── */
+.ticket-form-details-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  cursor: pointer;
+  user-select: none;
+  border-bottom: 1px solid var(--ion-color-light, #f0f0f0);
+}
+
+.ticket-form-details-toggle span {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ion-text-color);
+}
+
+.ticket-form-details-chevron {
+  font-size: 18px;
+  color: var(--ion-color-medium);
+  transition: transform 0.25s ease;
+}
+
+.ticket-form-details-chevron.expanded {
+  transform: rotate(180deg);
+}
+
+.ticket-form-details-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.ticket-form-details-body.expanded {
+  max-height: 900px;
+}
+
+.ticket-form-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+}
+
+/* ── Grid Field ── */
+.ticket-form-grid-field {
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border-bottom: 1px solid var(--ion-color-light, #f0f0f0);
+}
+
+.ticket-form-grid-field:nth-child(odd) {
+  border-right: 1px solid var(--ion-color-light, #f0f0f0);
+}
+
+.ticket-form-grid-field.full-width {
+  grid-column: 1 / -1;
+  border-right: none;
+}
+
+.ticket-form-grid-field.has-error {
+  background: rgba(211, 47, 47, 0.04);
+}
+
+.ticket-form-grid-field-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--ion-color-medium);
+}
+
+.ticket-form-grid-field input,
+.ticket-form-grid-field textarea {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: var(--ion-text-color);
+  padding: 0;
+  width: 100%;
+  font-family: inherit;
+  resize: none;
+}
+
+.ticket-form-grid-field input::placeholder,
+.ticket-form-grid-field textarea::placeholder {
+  color: var(--ion-color-medium);
+  opacity: 0.6;
+}
+
+/* IonSelect inside grid field */
+.ticket-form-grid-field ion-select {
+  --padding-start: 0;
+  --padding-end: 0;
+  --padding-top: 0;
+  --padding-bottom: 0;
+  min-height: 0;
+  font-size: 14px;
+}
+
+/* ── Submit Button ── */
+.ticket-form-submit {
+  margin-top: 8px;
+}
+
+.ticket-form-submit ion-button {
+  --border-radius: 12px;
+  height: 48px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.ticket-form-error-text {
+  font-size: 12px;
+  color: #d32f2f;
+  line-height: 1.4;
+}
+
+.ticket-form-error-text-hero {
+  color: #d32f2f;
+  margin-top: 2px;
+}
+
+.ticket-form-row-error {
+  padding: 0 16px 10px 52px;
+  margin-top: -4px;
+}
+
+.ticket-form-submit-error {
+  margin: 0 4px 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(211, 47, 47, 0.08);
+  color: #d32f2f;
+  font-size: 13px;
+}

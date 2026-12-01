@@ -1,0 +1,178 @@
+/* ===== Overlay ===== */
+.tt-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  animation: tt-fade-in 0.2s ease;
+}
+
+@keyframes tt-fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* ===== Dialog ===== */
+.tt-dialog {
+  background: var(--app-surface-elevated);
+  border-radius: 14px;
+  width: 100%;
+  max-width: 380px;
+  max-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
+  animation: tt-scale-in 0.2s ease;
+}
+
+@keyframes tt-scale-in {
+  from {
+    transform: scale(0.92);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ===== Header ===== */
+.tt-header {
+  display: flex;
+  align-items: center;
+  background: var(--app-surface-soft);
+  flex-shrink: 0;
+  border-radius: 14px 14px 0 0;
+  border-bottom: 1px solid var(--app-border-color);
+}
+
+.tt-header .tt-col-tl {
+  background: transparent;
+}
+
+.tt-hcol {
+  flex: 1;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--app-text-strong);
+  padding: 10px 2px;
+  text-align: center;
+}
+
+.tt-hcol-first {
+  flex: 1.3;
+}
+
+
+/* ===== Scrollable body ===== */
+.tt-body {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ===== Row ===== */
+.tt-row {
+  display: flex;
+  align-items: stretch;
+}
+
+.tt-row-hl {
+  background: var(--app-highlight-primary);
+}
+
+/* ===== Timeline cell =====
+   Always 3 children: top-seg, dot, bot-seg.
+   flex column, so dot is always vertically centered.
+   First row hides top-seg, last row hides bot-seg (but they still take space). */
+.tt-col-tl {
+  width: 28px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tt-seg {
+  width: 2px;
+  flex: 1;
+  background: var(--app-border-color);
+}
+
+.tt-seg-on {
+  background: var(--ion-color-primary);
+}
+
+.tt-seg-hide {
+  background: transparent !important;
+}
+
+.tt-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--app-surface-elevated);
+  border: 2px solid var(--app-border-strong);
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+.tt-dot-on {
+  border-color: var(--ion-color-primary);
+  background: var(--app-surface-elevated);
+}
+
+.tt-dot-hl {
+  border-color: var(--ion-color-primary);
+  background: var(--ion-color-primary);
+}
+
+/* ===== Data cells ===== */
+.tt-cell {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  padding: 9px 2px;
+  color: var(--app-text-body);
+}
+
+.tt-cell-name {
+  flex: 1.3;
+  justify-content: flex-start;
+  padding-left: 2px;
+}
+
+.tt-cell-hl {
+  font-weight: 500;
+  color: var(--ion-color-primary);
+}
+
+.tt-cell-time {
+  font-variant-numeric: tabular-nums;
+}
+
+.tt-cell-stay {
+  font-size: 13px;
+}
+
+.tt-cell-delay {
+  font-size: 13px;
+  color: #4caf50;
+}
+
+.tt-cell-late {
+  color: #e53935;
+  font-weight: 600;
+}

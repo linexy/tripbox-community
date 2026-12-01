@@ -1,0 +1,2756 @@
+[
+  {
+    "id": 1,
+    "airport_name": "衡阳南岳",
+    "airport_code": "HNY",
+    "city": "衡阳",
+    "province": "湖南省",
+    "latitude": 27.2327,
+    "longitude": 112.739
+  },
+  {
+    "id": 2,
+    "airport_name": "哈尔滨太平",
+    "airport_code": "HRB",
+    "city": "哈尔滨",
+    "province": "黑龙江省",
+    "latitude": 24.1023,
+    "longitude": 120.772
+  },
+  {
+    "id": 3,
+    "airport_name": "花土沟",
+    "airport_code": "HTT",
+    "city": "花土沟",
+    "province": "青海省",
+    "latitude": 38.2,
+    "longitude": 90.842
+  },
+  {
+    "id": 4,
+    "airport_name": "和田",
+    "airport_code": "HTN",
+    "city": "和田",
+    "province": "新疆维吾尔自治区",
+    "latitude": 37.0384,
+    "longitude": 79.8679
+  },
+  {
+    "id": 5,
+    "airport_name": "惠州平潭",
+    "airport_code": "HUZ",
+    "city": "惠州",
+    "province": "广东省",
+    "latitude": 23.0464,
+    "longitude": 114.605
+  },
+  {
+    "id": 6,
+    "airport_name": "台州路桥",
+    "airport_code": "HYN",
+    "city": "黄岩",
+    "province": "浙江省",
+    "latitude": 28.6859,
+    "longitude": 121.29
+  },
+  {
+    "id": 7,
+    "airport_name": "阿坝红原",
+    "airport_code": "AHJ",
+    "city": "红原",
+    "province": "四川省",
+    "latitude": 32.5263,
+    "longitude": 102.356
+  },
+  {
+    "id": 8,
+    "airport_name": "山东菏泽牡丹",
+    "airport_code": "HZA",
+    "city": "菏泽",
+    "province": "山东省",
+    "latitude": 35.2509,
+    "longitude": 115.417
+  },
+  {
+    "id": 9,
+    "airport_name": "汉中城固",
+    "airport_code": "HZG",
+    "city": "汉中",
+    "province": "陕西省",
+    "latitude": 33.1317,
+    "longitude": 107.207
+  },
+  {
+    "id": 10,
+    "airport_name": "黄山屯溪",
+    "airport_code": "TXN",
+    "city": "黄山",
+    "province": "安徽省",
+    "latitude": 30.1378,
+    "longitude": 118.165
+  },
+  {
+    "id": 11,
+    "airport_name": "海口美兰",
+    "airport_code": "HAK",
+    "city": "海口",
+    "province": "海南省",
+    "latitude": 19.9364,
+    "longitude": 110.464
+  },
+  {
+    "id": 12,
+    "airport_name": "河池金城江",
+    "airport_code": "HCJ",
+    "city": "河池",
+    "province": "广西壮族自治区",
+    "latitude": 24.6934,
+    "longitude": 108.057
+  },
+  {
+    "id": 13,
+    "airport_name": "邯郸",
+    "airport_code": "HDG",
+    "city": "邯郸",
+    "province": "河北省",
+    "latitude": 36.5255,
+    "longitude": 114.431
+  },
+  {
+    "id": 14,
+    "airport_name": "黑河瑷珲",
+    "airport_code": "HEK",
+    "city": "黑河",
+    "province": "黑龙江省",
+    "latitude": 50.1757,
+    "longitude": 127.317
+  },
+  {
+    "id": 15,
+    "airport_name": "呼和浩特白塔",
+    "airport_code": "HET",
+    "city": "呼和浩特",
+    "province": "内蒙古自治区",
+    "latitude": 40.8531,
+    "longitude": 111.827
+  },
+  {
+    "id": 16,
+    "airport_name": "合肥肥东白龙",
+    "airport_code": "FDA",
+    "city": "合肥",
+    "province": "安徽省",
+    "latitude": 32.1124,
+    "longitude": 117.457
+  },
+  {
+    "id": 17,
+    "airport_name": "杭州萧山",
+    "airport_code": "HGH",
+    "city": "杭州",
+    "province": "浙江省",
+    "latitude": 30.2362,
+    "longitude": 120.435
+  },
+  {
+    "id": 18,
+    "airport_name": "淮安涟水",
+    "airport_code": "HIA",
+    "city": "淮安",
+    "province": "江苏省",
+    "latitude": 33.7891,
+    "longitude": 119.131
+  },
+  {
+    "id": 19,
+    "airport_name": "怀化芷江",
+    "airport_code": "HJJ",
+    "city": "怀化",
+    "province": "湖南省",
+    "latitude": 27.4401,
+    "longitude": 109.708
+  },
+  {
+    "id": 20,
+    "airport_name": "霍林郭勒霍林河",
+    "airport_code": "HUO",
+    "city": "霍林郭勒",
+    "province": "内蒙古自治区",
+    "latitude": 45.4855,
+    "longitude": 119.416
+  },
+  {
+    "id": 21,
+    "airport_name": "呼伦贝尔海拉尔",
+    "airport_code": "HLD",
+    "city": "海拉尔",
+    "province": "内蒙古自治区",
+    "latitude": 49.2092,
+    "longitude": 119.831
+  },
+  {
+    "id": 22,
+    "airport_name": "哈密",
+    "airport_code": "HMI",
+    "city": "哈密",
+    "province": "新疆维吾尔自治区",
+    "latitude": 42.8431,
+    "longitude": 93.6641
+  },
+  {
+    "id": 23,
+    "airport_name": "花莲",
+    "airport_code": "HUN",
+    "city": "中国花莲",
+    "province": "中国台湾",
+    "latitude": 23.9914,
+    "longitude": 121.606
+  },
+  {
+    "id": 24,
+    "airport_name": "神农架",
+    "airport_code": "HPG",
+    "city": "神农架",
+    "province": "湖北省",
+    "latitude": 23.0412,
+    "longitude": 113.373
+  },
+  {
+    "id": 25,
+    "airport_name": "上海浦东",
+    "airport_code": "PVG",
+    "city": "上海",
+    "province": "上海直辖市",
+    "latitude": 31.1512,
+    "longitude": 121.809
+  },
+  {
+    "id": 26,
+    "airport_name": "石河子花园",
+    "airport_code": "SHF",
+    "city": "石河子",
+    "province": "新疆维吾尔自治区",
+    "latitude": 44.2445,
+    "longitude": 85.8939
+  },
+  {
+    "id": 27,
+    "airport_name": "沈阳桃仙",
+    "airport_code": "SHE",
+    "city": "沈阳",
+    "province": "辽宁省",
+    "latitude": 41.6328,
+    "longitude": 123.493
+  },
+  {
+    "id": 28,
+    "airport_name": "韶关丹霞",
+    "airport_code": "HSC",
+    "city": "韶关",
+    "province": "广东省",
+    "latitude": 24.9717,
+    "longitude": 113.434
+  },
+  {
+    "id": 29,
+    "airport_name": "石家庄正定",
+    "airport_code": "SJW",
+    "city": "石家庄",
+    "province": "河北省",
+    "latitude": 38.2783,
+    "longitude": 114.699
+  },
+  {
+    "id": 30,
+    "airport_name": "上饶三清山",
+    "airport_code": "SQD",
+    "city": "上饶",
+    "province": "江西省",
+    "latitude": 23.0109,
+    "longitude": 116.034
+  },
+  {
+    "id": 31,
+    "airport_name": "三明沙县",
+    "airport_code": "SQJ",
+    "city": "三明",
+    "province": "福建省",
+    "latitude": 26.4221,
+    "longitude": 117.838
+  },
+  {
+    "id": 32,
+    "airport_name": "嵊泗菜园直升机停机坪",
+    "airport_code": "SSU",
+    "city": "嵊泗",
+    "province": "浙江省",
+    "latitude": 30.7256,
+    "longitude": 122.451
+  },
+  {
+    "id": 33,
+    "airport_name": "揭阳潮汕",
+    "airport_code": "SWA",
+    "city": "汕头",
+    "province": "广东省",
+    "latitude": 23.4628,
+    "longitude": 116.279
+  },
+  {
+    "id": 34,
+    "airport_name": "莎车",
+    "airport_code": "QSZ",
+    "city": "莎车",
+    "province": "新疆维吾尔自治区",
+    "latitude": 38.2455,
+    "longitude": 77.0603
+  },
+  {
+    "id": 36,
+    "airport_name": "松原查干湖",
+    "airport_code": "YSQ",
+    "city": "松原",
+    "province": "吉林省",
+    "latitude": 44.9343,
+    "longitude": 124.558
+  },
+  {
+    "id": 37,
+    "airport_name": "普洱思茅",
+    "airport_code": "SYM",
+    "city": "思茅",
+    "province": "云南省",
+    "latitude": 22.791,
+    "longitude": 100.96
+  },
+  {
+    "id": 38,
+    "airport_name": "三亚凤凰",
+    "airport_code": "SYX",
+    "city": "三亚",
+    "province": "海南省",
+    "latitude": 18.3073,
+    "longitude": 109.414
+  },
+  {
+    "id": 39,
+    "airport_name": "朔州滋润",
+    "airport_code": "SZH",
+    "city": "朔州",
+    "province": "山西省",
+    "latitude": 39.2795,
+    "longitude": 112.695
+  },
+  {
+    "id": 40,
+    "airport_name": "深圳宝安",
+    "airport_code": "SZX",
+    "city": "深圳",
+    "province": "广东省",
+    "latitude": 22.6318,
+    "longitude": 113.812
+  },
+  {
+    "id": 41,
+    "airport_name": "十堰武当山",
+    "airport_code": "WDS",
+    "city": "十堰",
+    "province": "湖北省",
+    "latitude": 32.511,
+    "longitude": 111.087
+  },
+  {
+    "id": 42,
+    "airport_name": "邵阳武冈",
+    "airport_code": "WGN",
+    "city": "邵阳",
+    "province": "湖南省",
+    "latitude": 26.9906,
+    "longitude": 111.274
+  },
+  {
+    "id": 43,
+    "airport_name": "滨州",
+    "airport_code": "CBZ",
+    "city": "滨州",
+    "province": "山东省",
+    "latitude": 37.3634,
+    "longitude": 117.915
+  },
+  {
+    "id": 44,
+    "airport_name": "毕节飞雄",
+    "airport_code": "BFJ",
+    "city": "毕节",
+    "province": "贵州省",
+    "latitude": 27.2618,
+    "longitude": 105.483
+  },
+  {
+    "id": 45,
+    "airport_name": "北海福成",
+    "airport_code": "BHY",
+    "city": "北海",
+    "province": "广西壮族自治区",
+    "latitude": 21.5404,
+    "longitude": 109.293
+  },
+  {
+    "id": 46,
+    "airport_name": "博乐阿拉山口",
+    "airport_code": "BPL",
+    "city": "博乐",
+    "province": "新疆维吾尔自治区",
+    "latitude": 44.8984,
+    "longitude": 82.3035
+  },
+  {
+    "id": 47,
+    "airport_name": "保山云瑞",
+    "airport_code": "BSD",
+    "city": "保山",
+    "province": "云南省",
+    "latitude": 25.048,
+    "longitude": 99.163
+  },
+  {
+    "id": 48,
+    "airport_name": "巴中恩阳",
+    "airport_code": "BZX",
+    "city": "巴中",
+    "province": "四川省",
+    "latitude": 31.7399,
+    "longitude": 106.649
+  },
+  {
+    "id": 49,
+    "airport_name": "长白山",
+    "airport_code": "NBS",
+    "city": "白山",
+    "province": "吉林省",
+    "latitude": 39.873,
+    "longitude": 116.192
+  },
+  {
+    "id": 50,
+    "airport_name": "百色巴马",
+    "airport_code": "AEB",
+    "city": "百色",
+    "province": "广西壮族自治区",
+    "latitude": 23.7175,
+    "longitude": 106.965
+  },
+  {
+    "id": 51,
+    "airport_name": "巴彦淖尔天吉泰",
+    "airport_code": "RLK",
+    "city": "巴彦淖尔",
+    "province": "内蒙古自治区",
+    "latitude": 40.9265,
+    "longitude": 107.742
+  },
+  {
+    "id": 52,
+    "airport_name": "白城长安",
+    "airport_code": "DBC",
+    "city": "白城",
+    "province": "吉林省",
+    "latitude": 45.5083,
+    "longitude": 123.025
+  },
+  {
+    "id": 53,
+    "airport_name": "包头东河",
+    "airport_code": "BAV",
+    "city": "包头",
+    "province": "内蒙古自治区",
+    "latitude": 40.5625,
+    "longitude": 110.004
+  },
+  {
+    "id": 54,
+    "airport_name": "迪庆香格里拉",
+    "airport_code": "DIG",
+    "city": "迪庆",
+    "province": "云南省",
+    "latitude": 27.7918,
+    "longitude": 99.6833
+  },
+  {
+    "id": 55,
+    "airport_name": "东极庙子湖直升机停机坪",
+    "airport_code": "DJC",
+    "city": "东极庙子湖",
+    "province": "浙江省",
+    "latitude": 30.1926,
+    "longitude": 122.689
+  },
+  {
+    "id": 56,
+    "airport_name": "大连周水子",
+    "airport_code": "DLC",
+    "city": "大连",
+    "province": "辽宁省",
+    "latitude": 38.9622,
+    "longitude": 121.543
+  },
+  {
+    "id": 57,
+    "airport_name": "海西德令哈",
+    "airport_code": "HXD",
+    "city": "德令哈",
+    "province": "青海省",
+    "latitude": 37.1279,
+    "longitude": 97.2685
+  },
+  {
+    "id": 58,
+    "airport_name": "大理凤仪",
+    "airport_code": "DLU",
+    "city": "大理",
+    "province": "云南省",
+    "latitude": 25.6477,
+    "longitude": 100.323
+  },
+  {
+    "id": 59,
+    "airport_name": "敦煌莫高",
+    "airport_code": "DNH",
+    "city": "敦煌",
+    "province": "甘肃省",
+    "latitude": 40.1664,
+    "longitude": 94.8064
+  },
+  {
+    "id": 60,
+    "airport_name": "东营胜利",
+    "airport_code": "DOY",
+    "city": "东营",
+    "province": "山东省",
+    "latitude": 37.5062,
+    "longitude": 118.792
+  },
+  {
+    "id": 61,
+    "airport_name": "大庆萨尔图",
+    "airport_code": "DQA",
+    "city": "大庆",
+    "province": "黑龙江省",
+    "latitude": 46.7522,
+    "longitude": 125.143
+  },
+  {
+    "id": 62,
+    "airport_name": "德清莫干山",
+    "airport_code": "DEQ",
+    "city": "德清",
+    "province": "浙江省",
+    "latitude": 30.4997,
+    "longitude": 120.114
+  },
+  {
+    "id": 63,
+    "airport_name": "东阳横店",
+    "airport_code": "HEW",
+    "city": "东阳",
+    "province": "浙江省",
+    "latitude": 29.1229,
+    "longitude": 120.249
+  },
+  {
+    "id": 64,
+    "airport_name": "儋州市西庆",
+    "airport_code": "DXQ",
+    "city": "儋州",
+    "province": "海南省",
+    "latitude": 19.5503,
+    "longitude": 109.441
+  },
+  {
+    "id": 65,
+    "airport_name": "大同云冈",
+    "airport_code": "DAT",
+    "city": "大同",
+    "province": "山西省",
+    "latitude": 40.097,
+    "longitude": 113.227
+  },
+  {
+    "id": 66,
+    "airport_name": "达州金垭",
+    "airport_code": "DZH",
+    "city": "达州",
+    "province": "四川省",
+    "latitude": 31.043,
+    "longitude": 107.444
+  },
+  {
+    "id": 67,
+    "airport_name": "稻城亚丁",
+    "airport_code": "DCY",
+    "city": "稻城",
+    "province": "四川省",
+    "latitude": 29.3122,
+    "longitude": 100.063
+  },
+  {
+    "id": 68,
+    "airport_name": "丹东浪头",
+    "airport_code": "DDG",
+    "city": "丹东",
+    "province": "辽宁省",
+    "latitude": 40.0401,
+    "longitude": 124.335
+  },
+  {
+    "id": 69,
+    "airport_name": "日喀则定日",
+    "airport_code": "DDR",
+    "city": "西藏自治区定日县",
+    "province": "西藏自治区",
+    "latitude": 28.6001,
+    "longitude": 86.8033
+  },
+  {
+    "id": 70,
+    "airport_name": "德宏芒市",
+    "airport_code": "LUM",
+    "city": "德宏",
+    "province": "云南省",
+    "latitude": 24.3991,
+    "longitude": 98.5324
+  },
+  {
+    "id": 71,
+    "airport_name": "丹凤",
+    "airport_code": "DFA",
+    "city": "丹凤",
+    "province": "陕西省",
+    "latitude": 33.6958,
+    "longitude": 110.327
+  },
+  {
+    "id": 72,
+    "airport_name": "乌兰浩特义勒利特",
+    "airport_code": "HLH",
+    "city": "乌兰浩特",
+    "province": "内蒙古自治区",
+    "latitude": 46.0713,
+    "longitude": 122.076
+  },
+  {
+    "id": 73,
+    "airport_name": "文山砚山",
+    "airport_code": "WNH",
+    "city": "文山",
+    "province": "云南省",
+    "latitude": 23.5568,
+    "longitude": 104.328
+  },
+  {
+    "id": 74,
+    "airport_name": "温州龙湾",
+    "airport_code": "WNZ",
+    "city": "温州",
+    "province": "浙江省",
+    "latitude": 27.9071,
+    "longitude": 120.854
+  },
+  {
+    "id": 75,
+    "airport_name": "乌尔禾百口泉",
+    "airport_code": "WRH",
+    "city": "乌尔禾",
+    "province": "新疆维吾尔自治区",
+    "latitude": 45.8958,
+    "longitude": 85.3496
+  },
+  {
+    "id": 76,
+    "airport_name": "重庆巫山",
+    "airport_code": "WSK",
+    "city": "巫山",
+    "province": "重庆直辖市",
+    "latitude": 30.9333,
+    "longitude": 107.95
+  },
+  {
+    "id": 77,
+    "airport_name": "乌审旗嘎鲁图",
+    "airport_code": "WSQ",
+    "city": "乌审旗",
+    "province": "内蒙古自治区",
+    "latitude": 38.62,
+    "longitude": 108.82
+  },
+  {
+    "id": 78,
+    "airport_name": "乌海",
+    "airport_code": "WUA",
+    "city": "乌海",
+    "province": "内蒙古自治区",
+    "latitude": 39.7941,
+    "longitude": 106.805
+  },
+  {
+    "id": 79,
+    "airport_name": "武汉天河",
+    "airport_code": "WUH",
+    "city": "武汉",
+    "province": "湖北省",
+    "latitude": 30.7723,
+    "longitude": 114.218
+  },
+  {
+    "id": 80,
+    "airport_name": "武夷山",
+    "airport_code": "WUS",
+    "city": "武夷山",
+    "province": "福建省",
+    "latitude": 27.7051,
+    "longitude": 118.005
+  },
+  {
+    "id": 81,
+    "airport_name": "苏南硕放",
+    "airport_code": "WUX",
+    "city": "无锡",
+    "province": "江苏省",
+    "latitude": 31.5068,
+    "longitude": 120.431
+  },
+  {
+    "id": 82,
+    "airport_name": "梧州西江",
+    "airport_code": "WUZ",
+    "city": "梧州",
+    "province": "广西壮族自治区",
+    "latitude": 23.397,
+    "longitude": 111.108
+  },
+  {
+    "id": 83,
+    "airport_name": "乌鲁木齐地窝堡",
+    "airport_code": "URC",
+    "city": "乌鲁木齐",
+    "province": "新疆维吾尔自治区",
+    "latitude": 43.9036,
+    "longitude": 87.4745
+  },
+  {
+    "id": 84,
+    "airport_name": "乌拉特中旗",
+    "airport_code": "WZQ",
+    "city": "乌拉特中旗",
+    "province": "内蒙古自治区",
+    "latitude": 41.5874,
+    "longitude": 108.513
+  },
+  {
+    "id": 85,
+    "airport_name": "万州五桥",
+    "airport_code": "WXN",
+    "city": "万州",
+    "province": "重庆直辖市",
+    "latitude": 30.8003,
+    "longitude": 108.436
+  },
+  {
+    "id": 86,
+    "airport_name": "重庆仙女山",
+    "airport_code": "CQW",
+    "city": "重庆市武隆区",
+    "province": "重庆市",
+    "latitude": 29.4618,
+    "longitude": 107.699
+  },
+  {
+    "id": 87,
+    "airport_name": "围场御道口",
+    "airport_code": "YDK",
+    "city": "围场满族蒙古族自治县",
+    "province": "河北省",
+    "latitude": 42.139,
+    "longitude": 116.889
+  },
+  {
+    "id": 88,
+    "airport_name": "五大连池德都",
+    "airport_code": "DTU",
+    "city": "五大连池",
+    "province": "黑龙江省",
+    "latitude": 48.4481,
+    "longitude": 126.139
+  },
+  {
+    "id": 89,
+    "airport_name": "潍坊南苑",
+    "airport_code": "WEF",
+    "city": "潍坊",
+    "province": "山东省",
+    "latitude": 36.6465,
+    "longitude": 119.123
+  },
+  {
+    "id": 90,
+    "airport_name": "威海大水泊",
+    "airport_code": "WEH",
+    "city": "威海",
+    "province": "山东省",
+    "latitude": 37.1897,
+    "longitude": 122.24
+  },
+  {
+    "id": 91,
+    "airport_name": "乌兰察布集宁",
+    "airport_code": "UCB",
+    "city": "乌兰察布",
+    "province": "内蒙古自治区",
+    "latitude": 41.1286,
+    "longitude": 113.117
+  },
+  {
+    "id": 92,
+    "airport_name": "芜湖宣州",
+    "airport_code": "WHA",
+    "city": "芜湖",
+    "province": "安徽省",
+    "latitude": 31.1041,
+    "longitude": 118.668
+  },
+  {
+    "id": 93,
+    "airport_name": "建三江湿地",
+    "airport_code": "JSJ",
+    "city": "建三江",
+    "province": "黑龙江省",
+    "latitude": 47.2556,
+    "longitude": 132.644
+  },
+  {
+    "id": 94,
+    "airport_name": "荆州沙市",
+    "airport_code": "SHS",
+    "city": "荆州",
+    "province": "湖北省",
+    "latitude": 30.2907,
+    "longitude": 112.454
+  },
+  {
+    "id": 95,
+    "airport_name": "鸡西兴凯湖",
+    "airport_code": "JXA",
+    "city": "鸡西",
+    "province": "黑龙江省",
+    "latitude": 45.4555,
+    "longitude": 132.26
+  },
+  {
+    "id": 96,
+    "airport_name": "九寨沟黄龙",
+    "airport_code": "JZH",
+    "city": "九寨沟",
+    "province": "四川省",
+    "latitude": 33.2517,
+    "longitude": 104.243
+  },
+  {
+    "id": 97,
+    "airport_name": "济南遥墙",
+    "airport_code": "TNA",
+    "city": "济南",
+    "province": "山东省",
+    "latitude": 36.8514,
+    "longitude": 117.213
+  },
+  {
+    "id": 98,
+    "airport_name": "景德镇罗家",
+    "airport_code": "JDZ",
+    "city": "景德镇",
+    "province": "江西省",
+    "latitude": 29.3362,
+    "longitude": 117.182
+  },
+  {
+    "id": 99,
+    "airport_name": "嘉峪关酒泉",
+    "airport_code": "JGN",
+    "city": "嘉峪关",
+    "province": "甘肃省",
+    "latitude": 39.8645,
+    "longitude": 98.3411
+  },
+  {
+    "id": 100,
+    "airport_name": "大兴安岭鄂伦春",
+    "airport_code": "JGD",
+    "city": "加格达奇",
+    "province": "黑龙江省",
+    "latitude": 50.3734,
+    "longitude": 124.122
+  },
+  {
+    "id": 101,
+    "airport_name": "井冈山",
+    "airport_code": "JGS",
+    "city": "井冈山",
+    "province": "江西省",
+    "latitude": 26.748,
+    "longitude": 114.289
+  },
+  {
+    "id": 102,
+    "airport_name": "池州九华山",
+    "airport_code": "JUH",
+    "city": "九华山",
+    "province": "安徽省",
+    "latitude": 30.4787,
+    "longitude": 117.824
+  },
+  {
+    "id": 103,
+    "airport_name": "建德千岛湖",
+    "airport_code": "JDE",
+    "city": "建德",
+    "province": "浙江省",
+    "latitude": 29.4748,
+    "longitude": 119.281
+  },
+  {
+    "id": 104,
+    "airport_name": "金昌金川",
+    "airport_code": "JIC",
+    "city": "金昌",
+    "province": "甘肃省",
+    "latitude": 38.5419,
+    "longitude": 102.351
+  },
+  {
+    "id": 105,
+    "airport_name": "西双版纳嘎洒",
+    "airport_code": "JHG",
+    "city": "景洪",
+    "province": "云南省",
+    "latitude": 21.9703,
+    "longitude": 100.767
+  },
+  {
+    "id": 106,
+    "airport_name": "九江庐山",
+    "airport_code": "JIU",
+    "city": "九江",
+    "province": "江西省",
+    "latitude": 29.4482,
+    "longitude": 116.045
+  },
+  {
+    "id": 107,
+    "airport_name": "泉州晋江",
+    "airport_code": "JJN",
+    "city": "晋江",
+    "province": "福建省",
+    "latitude": 24.7949,
+    "longitude": 118.593
+  },
+  {
+    "id": 108,
+    "airport_name": "佳木斯东郊",
+    "airport_code": "JMU",
+    "city": "佳木斯",
+    "province": "黑龙江省",
+    "latitude": 46.8468,
+    "longitude": 130.464
+  },
+  {
+    "id": 109,
+    "airport_name": "济宁大安",
+    "airport_code": "JNG",
+    "city": "济宁",
+    "province": "山东省",
+    "latitude": 35.6461,
+    "longitude": 116.751
+  },
+  {
+    "id": 110,
+    "airport_name": "锦州湾",
+    "airport_code": "JNZ",
+    "city": "锦州",
+    "province": "辽宁省",
+    "latitude": 40.9329,
+    "longitude": 121.286
+  },
+  {
+    "id": 111,
+    "airport_name": "尚义",
+    "airport_code": "KNH",
+    "city": "中国金门",
+    "province": "中国台湾",
+    "latitude": 24.4331,
+    "longitude": 118.373
+  },
+  {
+    "id": 112,
+    "airport_name": "嘉义",
+    "airport_code": "CYI",
+    "city": "中国嘉义",
+    "province": "中国台湾",
+    "latitude": 23.4791,
+    "longitude": 120.458
+  },
+  {
+    "id": 113,
+    "airport_name": "拉萨贡嘎",
+    "airport_code": "LXA",
+    "city": "拉萨",
+    "province": "西藏自治区",
+    "latitude": 29.2937,
+    "longitude": 90.9121
+  },
+  {
+    "id": 114,
+    "airport_name": "洛阳北郊",
+    "airport_code": "LYA",
+    "city": "洛阳",
+    "province": "河南省",
+    "latitude": 30.0237,
+    "longitude": 103.058
+  },
+  {
+    "id": 115,
+    "airport_name": "连云港花果山",
+    "airport_code": "LYG",
+    "city": "连云港",
+    "province": "江苏省",
+    "latitude": 34.6745,
+    "longitude": 119.269
+  },
+  {
+    "id": 116,
+    "airport_name": "临沂启阳",
+    "airport_code": "LYI",
+    "city": "临沂",
+    "province": "山东省",
+    "latitude": 35.0483,
+    "longitude": 118.416
+  },
+  {
+    "id": 117,
+    "airport_name": "阆中古城",
+    "airport_code": "LZG",
+    "city": "阆中",
+    "province": "四川省",
+    "latitude": 31.5006,
+    "longitude": 106.039
+  },
+  {
+    "id": 118,
+    "airport_name": "柳州白莲",
+    "airport_code": "LZH",
+    "city": "柳州",
+    "province": "广西壮族自治区",
+    "latitude": 24.2043,
+    "longitude": 109.398
+  },
+  {
+    "id": 119,
+    "airport_name": "泸州云龙",
+    "airport_code": "LZO",
+    "city": "泸州",
+    "province": "四川省",
+    "latitude": 29.0228,
+    "longitude": 105.469
+  },
+  {
+    "id": 120,
+    "airport_name": "林芝米林",
+    "airport_code": "LZY",
+    "city": "林芝",
+    "province": "西藏自治区",
+    "latitude": 29.3019,
+    "longitude": 94.3361
+  },
+  {
+    "id": 121,
+    "airport_name": "黔南荔波",
+    "airport_code": "LLB",
+    "city": "荔波",
+    "province": "贵州省",
+    "latitude": 25.4438,
+    "longitude": 107.968
+  },
+  {
+    "id": 122,
+    "airport_name": "龙岩冠豸山",
+    "airport_code": "LCX",
+    "city": "龙岩",
+    "province": "福建省",
+    "latitude": 25.679,
+    "longitude": 116.759
+  },
+  {
+    "id": 123,
+    "airport_name": "兰坪丰华",
+    "airport_code": "LFH",
+    "city": "兰坪",
+    "province": "云南省",
+    "latitude": 26.6255,
+    "longitude": 99.5515
+  },
+  {
+    "id": 124,
+    "airport_name": "临汾尧都",
+    "airport_code": "LFQ",
+    "city": "临汾",
+    "province": "山西省",
+    "latitude": 36.1343,
+    "longitude": 111.646
+  },
+  {
+    "id": 125,
+    "airport_name": "山南隆子",
+    "airport_code": "LGZ",
+    "city": "山南市隆子县",
+    "province": "西藏自治区",
+    "latitude": 28.4227,
+    "longitude": 92.3471
+  },
+  {
+    "id": 126,
+    "airport_name": "兰州中川",
+    "airport_code": "LHW",
+    "city": "兰州",
+    "province": "甘肃省",
+    "latitude": 36.5074,
+    "longitude": 103.617
+  },
+  {
+    "id": 127,
+    "airport_name": "丽江三义",
+    "airport_code": "LJG",
+    "city": "丽江",
+    "province": "云南省",
+    "latitude": 26.6717,
+    "longitude": 100.247
+  },
+  {
+    "id": 128,
+    "airport_name": "吕梁大武",
+    "airport_code": "LLV",
+    "city": "吕梁",
+    "province": "山西省",
+    "latitude": 37.6844,
+    "longitude": 111.149
+  },
+  {
+    "id": 129,
+    "airport_name": "临沧",
+    "airport_code": "LNJ",
+    "city": "临沧",
+    "province": "云南省",
+    "latitude": 23.7421,
+    "longitude": 100.026
+  },
+  {
+    "id": 130,
+    "airport_name": "陇南成县",
+    "airport_code": "LNL",
+    "city": "陇南",
+    "province": "甘肃省",
+    "latitude": 33.7885,
+    "longitude": 105.799
+  },
+  {
+    "id": 131,
+    "airport_name": "陇川广宋",
+    "airport_code": "LCS",
+    "city": "陇川",
+    "province": "云南省",
+    "latitude": 24.2637,
+    "longitude": 97.9049
+  },
+  {
+    "id": 132,
+    "airport_name": "黔东南黎平",
+    "airport_code": "HZH",
+    "city": "黎平",
+    "province": "贵州省",
+    "latitude": 26.3187,
+    "longitude": 109.155
+  },
+  {
+    "id": 133,
+    "airport_name": "六盘水月照",
+    "airport_code": "LPF",
+    "city": "六盘水",
+    "province": "贵州省",
+    "latitude": 26.6048,
+    "longitude": 104.981
+  },
+  {
+    "id": 134,
+    "airport_name": "重庆梁平",
+    "airport_code": "LIA",
+    "city": "梁平",
+    "province": "重庆直辖市",
+    "latitude": 30.6771,
+    "longitude": 107.79
+  },
+  {
+    "id": 135,
+    "airport_name": "澜沧景迈",
+    "airport_code": "JMJ",
+    "city": "澜沧",
+    "province": "云南省",
+    "latitude": 22.4131,
+    "longitude": 99.7894
+  },
+  {
+    "id": 136,
+    "airport_name": "于田万方",
+    "airport_code": "YTW",
+    "city": "于田县",
+    "province": "中国新疆维吾尔自治区",
+    "latitude": 36.813,
+    "longitude": 81.7836
+  },
+  {
+    "id": 137,
+    "airport_name": "扬州泰州",
+    "airport_code": "YTY",
+    "city": "扬州",
+    "province": "江苏省",
+    "latitude": 32.5616,
+    "longitude": 119.721
+  },
+  {
+    "id": 138,
+    "airport_name": "玉树巴塘",
+    "airport_code": "YUS",
+    "city": "玉树",
+    "province": "青海省",
+    "latitude": 32.8356,
+    "longitude": 97.0364
+  },
+  {
+    "id": 139,
+    "airport_name": "岳阳三荷",
+    "airport_code": "YYA",
+    "city": "岳阳",
+    "province": "湖南省",
+    "latitude": 29.1445,
+    "longitude": 113.116
+  },
+  {
+    "id": 140,
+    "airport_name": "榆林榆阳",
+    "airport_code": "UYN",
+    "city": "榆林",
+    "province": "陕西省",
+    "latitude": 38.3577,
+    "longitude": 109.6
+  },
+  {
+    "id": 141,
+    "airport_name": "银川河东",
+    "airport_code": "INC",
+    "city": "银川",
+    "province": "宁夏回族自治区",
+    "latitude": 38.3226,
+    "longitude": 106.394
+  },
+  {
+    "id": 142,
+    "airport_name": "延安南泥湾",
+    "airport_code": "ENY",
+    "city": "延安",
+    "province": "陕西省",
+    "latitude": 36.3235,
+    "longitude": 109.657
+  },
+  {
+    "id": 143,
+    "airport_name": "伊春林都",
+    "airport_code": "LDS",
+    "city": "伊春",
+    "province": "黑龙江省",
+    "latitude": 47.7522,
+    "longitude": 129.025
+  },
+  {
+    "id": 144,
+    "airport_name": "宜宾五粮液",
+    "airport_code": "YBP",
+    "city": "宜宾",
+    "province": "四川省",
+    "latitude": 28.8485,
+    "longitude": 104.535
+  },
+  {
+    "id": 145,
+    "airport_name": "运城盐湖",
+    "airport_code": "YCU",
+    "city": "运城",
+    "province": "山西省",
+    "latitude": 35.0151,
+    "longitude": 110.998
+  },
+  {
+    "id": 146,
+    "airport_name": "永州零陵",
+    "airport_code": "LLF",
+    "city": "永州",
+    "province": "湖南省",
+    "latitude": 26.2217,
+    "longitude": 111.631
+  },
+  {
+    "id": 147,
+    "airport_name": "永川大安",
+    "airport_code": "YGA",
+    "city": "永川",
+    "province": "重庆直辖市",
+    "latitude": 29.3552,
+    "longitude": 106.011
+  },
+  {
+    "id": 148,
+    "airport_name": "宜春明月山",
+    "airport_code": "YIC",
+    "city": "宜春",
+    "province": "江西省",
+    "latitude": 27.7956,
+    "longitude": 114.314
+  },
+  {
+    "id": 149,
+    "airport_name": "宜昌三峡",
+    "airport_code": "YIH",
+    "city": "宜昌",
+    "province": "湖北省",
+    "latitude": 30.5528,
+    "longitude": 111.486
+  },
+  {
+    "id": 151,
+    "airport_name": "伊犁伊宁",
+    "airport_code": "YIN",
+    "city": "伊宁",
+    "province": "新疆维吾尔自治区",
+    "latitude": 43.9256,
+    "longitude": 81.3076
+  },
+  {
+    "id": 152,
+    "airport_name": "义乌",
+    "airport_code": "YIW",
+    "city": "义乌",
+    "province": "浙江省",
+    "latitude": 29.3421,
+    "longitude": 120.036
+  },
+  {
+    "id": 153,
+    "airport_name": "阳江合山",
+    "airport_code": "YJR",
+    "city": "阳江",
+    "province": "广东省",
+    "latitude": 21.9586,
+    "longitude": 112.107
+  },
+  {
+    "id": 154,
+    "airport_name": "营口兰旗",
+    "airport_code": "YKH",
+    "city": "营口",
+    "province": "辽宁省",
+    "latitude": 42.1972,
+    "longitude": 123.244
+  },
+  {
+    "id": 155,
+    "airport_name": "玉林福绵",
+    "airport_code": "YLX",
+    "city": "玉林",
+    "province": "广西壮族自治区",
+    "latitude": 22.4345,
+    "longitude": 110.125
+  },
+  {
+    "id": 156,
+    "airport_name": "延吉朝阳川",
+    "airport_code": "YNJ",
+    "city": "延吉",
+    "province": "吉林省",
+    "latitude": 42.8835,
+    "longitude": 129.456
+  },
+  {
+    "id": 157,
+    "airport_name": "烟台蓬莱",
+    "airport_code": "YNT",
+    "city": "烟台",
+    "province": "山东省",
+    "latitude": 37.6585,
+    "longitude": 120.992
+  },
+  {
+    "id": 158,
+    "airport_name": "盐城南洋",
+    "airport_code": "YNZ",
+    "city": "盐城",
+    "province": "江苏省",
+    "latitude": 33.4284,
+    "longitude": 120.209
+  },
+  {
+    "id": 159,
+    "airport_name": "遵义茅台",
+    "airport_code": "WMT",
+    "city": "茅台",
+    "province": "贵州省",
+    "latitude": 27.8519,
+    "longitude": 106.376
+  },
+  {
+    "id": 160,
+    "airport_name": "北京密云",
+    "airport_code": "YUN",
+    "city": "密云",
+    "province": "北京市",
+    "latitude": 40.3876,
+    "longitude": 116.843
+  },
+  {
+    "id": 161,
+    "airport_name": "牡丹江海浪",
+    "airport_code": "MDG",
+    "city": "牡丹江",
+    "province": "黑龙江省",
+    "latitude": 44.3288,
+    "longitude": 129.243
+  },
+  {
+    "id": 162,
+    "airport_name": "漠河古莲",
+    "airport_code": "OHE",
+    "city": "漠河",
+    "province": "黑龙江省",
+    "latitude": 52.9181,
+    "longitude": 122.432
+  },
+  {
+    "id": 163,
+    "airport_name": "绵阳南郊",
+    "airport_code": "MIG",
+    "city": "绵阳",
+    "province": "四川省",
+    "latitude": 31.4258,
+    "longitude": 104.749
+  },
+  {
+    "id": 164,
+    "airport_name": "莫旗尼尔基",
+    "airport_code": "DWS",
+    "city": "莫力达瓦达斡尔族自治旗",
+    "province": "内蒙古自治区",
+    "latitude": 48.4717,
+    "longitude": 124.498
+  },
+  {
+    "id": 165,
+    "airport_name": "梅州",
+    "airport_code": "MXZ",
+    "city": "梅县",
+    "province": "广东省",
+    "latitude": 24.0242,
+    "longitude": 115.984
+  },
+  {
+    "id": 166,
+    "airport_name": "满洲里西郊",
+    "airport_code": "NZH",
+    "city": "满洲里",
+    "province": "内蒙古自治区",
+    "latitude": 49.57,
+    "longitude": 117.336
+  },
+  {
+    "id": 167,
+    "airport_name": "马祖北竿",
+    "airport_code": "MFK",
+    "city": "中国马祖",
+    "province": "中国台湾",
+    "latitude": 31.1715,
+    "longitude": 104.124
+  },
+  {
+    "id": 168,
+    "airport_name": "马公",
+    "airport_code": "MZG",
+    "city": "中国马公",
+    "province": "中国台湾",
+    "latitude": 23.5384,
+    "longitude": 119.576
+  },
+  {
+    "id": 169,
+    "airport_name": "衢州",
+    "airport_code": "JUZ",
+    "city": "衢州",
+    "province": "浙江省",
+    "latitude": 28.9624,
+    "longitude": 118.901
+  },
+  {
+    "id": 170,
+    "airport_name": "黔江武陵山",
+    "airport_code": "JIQ",
+    "city": "黔江",
+    "province": "重庆直辖市",
+    "latitude": 29.5147,
+    "longitude": 108.834
+  },
+  {
+    "id": 171,
+    "airport_name": "秦皇岛北戴河",
+    "airport_code": "BPE",
+    "city": "秦皇岛",
+    "province": "河北省",
+    "latitude": 39.8527,
+    "longitude": 119.472
+  },
+  {
+    "id": 172,
+    "airport_name": "青岛胶东",
+    "airport_code": "TAO",
+    "city": "青岛",
+    "province": "山东省",
+    "latitude": 36.3606,
+    "longitude": 120.094
+  },
+  {
+    "id": 173,
+    "airport_name": "且末",
+    "airport_code": "IQM",
+    "city": "且末",
+    "province": "新疆维吾尔自治区",
+    "latitude": 38.2328,
+    "longitude": 85.4673
+  },
+  {
+    "id": 174,
+    "airport_name": "庆阳",
+    "airport_code": "IQN",
+    "city": "庆阳",
+    "province": "甘肃省",
+    "latitude": 35.8024,
+    "longitude": 107.61
+  },
+  {
+    "id": 175,
+    "airport_name": "齐齐哈尔三家子",
+    "airport_code": "NDG",
+    "city": "齐齐哈尔",
+    "province": "黑龙江省",
+    "latitude": 41.0522,
+    "longitude": 120.611
+  },
+  {
+    "id": 176,
+    "airport_name": "海北祁连",
+    "airport_code": "HBQ",
+    "city": "祁连",
+    "province": "青海省",
+    "latitude": 38.0122,
+    "longitude": 100.644
+  },
+  {
+    "id": 177,
+    "airport_name": "琼海博鳌",
+    "airport_code": "BAR",
+    "city": "琼海",
+    "province": "海南省",
+    "latitude": 19.1409,
+    "longitude": 110.459
+  },
+  {
+    "id": 178,
+    "airport_name": "昌都邦达",
+    "airport_code": "BPX",
+    "city": "昌都",
+    "province": "西藏自治区",
+    "latitude": 30.5486,
+    "longitude": 97.1114
+  },
+  {
+    "id": 179,
+    "airport_name": "张家口宁远",
+    "airport_code": "ZQZ",
+    "city": "赤城县",
+    "province": "河北省",
+    "latitude": 40.9128,
+    "longitude": 115.832
+  },
+  {
+    "id": 180,
+    "airport_name": "承德普宁",
+    "airport_code": "CDE",
+    "city": "承德",
+    "province": "河北省",
+    "latitude": 41.1236,
+    "longitude": 118.084
+  },
+  {
+    "id": 181,
+    "airport_name": "常德桃花源",
+    "airport_code": "CGD",
+    "city": "常德",
+    "province": "湖南省",
+    "latitude": 28.7826,
+    "longitude": 111.428
+  },
+  {
+    "id": 182,
+    "airport_name": "长春龙嘉",
+    "airport_code": "CGQ",
+    "city": "长春",
+    "province": "吉林省",
+    "latitude": 43.9959,
+    "longitude": 125.691
+  },
+  {
+    "id": 183,
+    "airport_name": "朝阳",
+    "airport_code": "CHG",
+    "city": "朝阳",
+    "province": "辽宁省",
+    "latitude": 41.4977,
+    "longitude": 120.39
+  },
+  {
+    "id": 184,
+    "airport_name": "赤峰玉龙",
+    "airport_code": "CIF",
+    "city": "赤峰",
+    "province": "内蒙古自治区",
+    "latitude": 42.2597,
+    "longitude": 118.888
+  },
+  {
+    "id": 185,
+    "airport_name": "长治王村",
+    "airport_code": "CIH",
+    "city": "长治",
+    "province": "山西省",
+    "latitude": 36.6625,
+    "longitude": 112.947
+  },
+  {
+    "id": 186,
+    "airport_name": "重庆江北",
+    "airport_code": "CKG",
+    "city": "重庆",
+    "province": "重庆直辖市",
+    "latitude": 29.6249,
+    "longitude": 106.767
+  },
+  {
+    "id": 187,
+    "airport_name": "长海大长山岛",
+    "airport_code": "CNI",
+    "city": "长海",
+    "province": "辽宁省",
+    "latitude": 39.2678,
+    "longitude": 122.67
+  },
+  {
+    "id": 188,
+    "airport_name": "长沙黄花",
+    "airport_code": "CSX",
+    "city": "长沙",
+    "province": "湖南省",
+    "latitude": 28.2225,
+    "longitude": 113.198
+  },
+  {
+    "id": 189,
+    "airport_name": "成都天府",
+    "airport_code": "TFU",
+    "city": "成都",
+    "province": "四川省",
+    "latitude": 30.6869,
+    "longitude": 103.795
+  },
+  {
+    "id": 190,
+    "airport_name": "沧源佤山",
+    "airport_code": "CWJ",
+    "city": "沧源",
+    "province": "云南省",
+    "latitude": 36.6537,
+    "longitude": 117.523
+  },
+  {
+    "id": 191,
+    "airport_name": "湖南省郴州北湖",
+    "airport_code": "HCZ",
+    "city": "郴州",
+    "province": "湖南省",
+    "latitude": 25.8116,
+    "longitude": 113.032
+  },
+  {
+    "id": 192,
+    "airport_name": "常州奔牛",
+    "airport_code": "CZX",
+    "city": "常州",
+    "province": "江苏省",
+    "latitude": 31.8486,
+    "longitude": 119.818
+  },
+  {
+    "id": 193,
+    "airport_name": "塔什库尔干红其拉普",
+    "airport_code": "HQL",
+    "city": "塔什库尔干塔吉克自治县",
+    "province": "新疆维吾尔自治区",
+    "latitude": 37.7729,
+    "longitude": 75.2244
+  },
+  {
+    "id": 194,
+    "airport_name": "塔城",
+    "airport_code": "TCG",
+    "city": "塔城",
+    "province": "新疆维吾尔自治区",
+    "latitude": 46.6722,
+    "longitude": 83.346
+  },
+  {
+    "id": 195,
+    "airport_name": "腾冲驼峰",
+    "airport_code": "TCZ",
+    "city": "腾冲",
+    "province": "云南省",
+    "latitude": 34.5426,
+    "longitude": 118.848
+  },
+  {
+    "id": 196,
+    "airport_name": "铜仁凤凰",
+    "airport_code": "TEN",
+    "city": "铜仁",
+    "province": "贵州省",
+    "latitude": 27.8811,
+    "longitude": 109.314
+  },
+  {
+    "id": 197,
+    "airport_name": "通辽",
+    "airport_code": "TGO",
+    "city": "通辽",
+    "province": "内蒙古自治区",
+    "latitude": 43.5594,
+    "longitude": 122.206
+  },
+  {
+    "id": 198,
+    "airport_name": "天水",
+    "airport_code": "THQ",
+    "city": "天水",
+    "province": "甘肃省",
+    "latitude": 34.5582,
+    "longitude": 105.864
+  },
+  {
+    "id": 199,
+    "airport_name": "吐鲁番交河",
+    "airport_code": "TLQ",
+    "city": "吐鲁番",
+    "province": "新疆维吾尔自治区",
+    "latitude": 43.0316,
+    "longitude": 89.1025
+  },
+  {
+    "id": 200,
+    "airport_name": "通化三源浦",
+    "airport_code": "TNH",
+    "city": "通化",
+    "province": "吉林省",
+    "latitude": 41.6793,
+    "longitude": 125.759
+  },
+  {
+    "id": 201,
+    "airport_name": "突泉太平",
+    "airport_code": "TQ1",
+    "city": "突泉",
+    "province": "内蒙古自治区",
+    "latitude": 45.4006,
+    "longitude": 121.639
+  },
+  {
+    "id": 202,
+    "airport_name": "天津滨海",
+    "airport_code": "TSN",
+    "city": "天津",
+    "province": "天津直辖市",
+    "latitude": 39.1302,
+    "longitude": 117.362
+  },
+  {
+    "id": 203,
+    "airport_name": "唐山三女河",
+    "airport_code": "TVS",
+    "city": "唐山",
+    "province": "河北省",
+    "latitude": 39.7246,
+    "longitude": 118
+  },
+  {
+    "id": 204,
+    "airport_name": "图木舒克唐王城",
+    "airport_code": "TWC",
+    "city": "图木舒克",
+    "province": "新疆维吾尔自治区",
+    "latitude": 39.8872,
+    "longitude": 79.2342
+  },
+  {
+    "id": 205,
+    "airport_name": "太原武宿",
+    "airport_code": "TYN",
+    "city": "太原",
+    "province": "山西省",
+    "latitude": 37.7543,
+    "longitude": 112.634
+  },
+  {
+    "id": 206,
+    "airport_name": "松山",
+    "airport_code": "TSA",
+    "city": "中国台北",
+    "province": "中国台湾",
+    "latitude": 25.0571,
+    "longitude": 121.563
+  },
+  {
+    "id": 207,
+    "airport_name": "台南",
+    "airport_code": "TNN",
+    "city": "中国台南",
+    "province": "中国台湾",
+    "latitude": 22.9886,
+    "longitude": 120.189
+  },
+  {
+    "id": 208,
+    "airport_name": "台东",
+    "airport_code": "TTT",
+    "city": "中国台东",
+    "province": "中国台湾",
+    "latitude": 22.7499,
+    "longitude": 121.117
+  },
+  {
+    "id": 209,
+    "airport_name": "清泉岗",
+    "airport_code": "RMQ",
+    "city": "中国台中",
+    "province": "中国台湾",
+    "latitude": 24.1609,
+    "longitude": 120.651
+  },
+  {
+    "id": 210,
+    "airport_name": "福州长乐",
+    "airport_code": "FOC",
+    "city": "福州",
+    "province": "福建省",
+    "latitude": 25.9281,
+    "longitude": 119.673
+  },
+  {
+    "id": 211,
+    "airport_name": "阜阳西关",
+    "airport_code": "FUG",
+    "city": "阜阳",
+    "province": "安徽省",
+    "latitude": 32.8793,
+    "longitude": 115.741
+  },
+  {
+    "id": 212,
+    "airport_name": "佛山沙堤",
+    "airport_code": "FUO",
+    "city": "佛山",
+    "province": "广东省",
+    "latitude": 23.0808,
+    "longitude": 113.076
+  },
+  {
+    "id": 213,
+    "airport_name": "富蕴可可托海",
+    "airport_code": "FYN",
+    "city": "富蕴",
+    "province": "新疆维吾尔自治区",
+    "latitude": 46.8066,
+    "longitude": 89.5172
+  },
+  {
+    "id": 214,
+    "airport_name": "抚远东极",
+    "airport_code": "FYJ",
+    "city": "抚远",
+    "province": "黑龙江省",
+    "latitude": 48.205,
+    "longitude": 134.374
+  },
+  {
+    "id": 215,
+    "airport_name": "舟山普陀山",
+    "airport_code": "HSN",
+    "city": "舟山",
+    "province": "浙江省",
+    "latitude": 29.9324,
+    "longitude": 122.366
+  },
+  {
+    "id": 216,
+    "airport_name": "张掖甘州",
+    "airport_code": "YZY",
+    "city": "张掖",
+    "province": "甘肃省",
+    "latitude": 38.8049,
+    "longitude": 100.672
+  },
+  {
+    "id": 217,
+    "airport_name": "昭通",
+    "airport_code": "ZAT",
+    "city": "昭通",
+    "province": "云南省",
+    "latitude": 27.3236,
+    "longitude": 103.758
+  },
+  {
+    "id": 218,
+    "airport_name": "张家界荷花",
+    "airport_code": "DYG",
+    "city": "张家界",
+    "province": "湖南省",
+    "latitude": 29.1015,
+    "longitude": 110.448
+  },
+  {
+    "id": 219,
+    "airport_name": "昭苏天马",
+    "airport_code": "ZFL",
+    "city": "昭苏",
+    "province": "新疆维吾尔自治区",
+    "latitude": 24.2919,
+    "longitude": 109.41
+  },
+  {
+    "id": 220,
+    "airport_name": "湛江吴川",
+    "airport_code": "ZHA",
+    "city": "湛江",
+    "province": "广东省",
+    "latitude": 21.4411,
+    "longitude": 110.78
+  },
+  {
+    "id": 221,
+    "airport_name": "扎兰屯成吉思汗",
+    "airport_code": "NZL",
+    "city": "扎兰屯",
+    "province": "内蒙古自治区",
+    "latitude": 47.873,
+    "longitude": 122.773
+  },
+  {
+    "id": 222,
+    "airport_name": "中卫沙坡头",
+    "airport_code": "ZHY",
+    "city": "中卫",
+    "province": "宁夏回族自治区",
+    "latitude": 37.5731,
+    "longitude": 105.159
+  },
+  {
+    "id": 223,
+    "airport_name": "郑州新郑",
+    "airport_code": "CGO",
+    "city": "郑州",
+    "province": "河南省",
+    "latitude": 34.5253,
+    "longitude": 113.855
+  },
+  {
+    "id": 224,
+    "airport_name": "珠海莲洲",
+    "airport_code": "LZL",
+    "city": "珠海",
+    "province": "广东省",
+    "latitude": 22.3329,
+    "longitude": 113.195
+  },
+  {
+    "id": 225,
+    "airport_name": "镇江大路",
+    "airport_code": "AZJ",
+    "city": "镇江",
+    "province": "江苏省",
+    "latitude": 21.8636,
+    "longitude": 110.704
+  },
+  {
+    "id": 226,
+    "airport_name": "遵义新舟",
+    "airport_code": "ZYI",
+    "city": "遵义",
+    "province": "贵州省",
+    "latitude": 27.8393,
+    "longitude": 107.252
+  },
+  {
+    "id": 227,
+    "airport_name": "西安咸阳",
+    "airport_code": "XIY",
+    "city": "西安",
+    "province": "陕西省",
+    "latitude": 34.2173,
+    "longitude": 108.936
+  },
+  {
+    "id": 228,
+    "airport_name": "忻州五台山",
+    "airport_code": "WUT",
+    "city": "忻州",
+    "province": "山西省",
+    "latitude": 38.5986,
+    "longitude": 112.989
+  },
+  {
+    "id": 229,
+    "airport_name": "湘西边城",
+    "airport_code": "DXJ",
+    "city": "湘西",
+    "province": "湖南省",
+    "latitude": 28.492,
+    "longitude": 109.53
+  },
+  {
+    "id": 230,
+    "airport_name": "信阳明港",
+    "airport_code": "XAI",
+    "city": "信阳",
+    "province": "河南省",
+    "latitude": 32.4895,
+    "longitude": 113.931
+  },
+  {
+    "id": 231,
+    "airport_name": "扎赉特旗音德尔",
+    "airport_code": "ZL1",
+    "city": "兴安盟",
+    "province": "内蒙古自治区",
+    "latitude": 46.7342,
+    "longitude": 122.934
+  },
+  {
+    "id": 232,
+    "airport_name": "襄阳刘集",
+    "airport_code": "XFN",
+    "city": "襄阳",
+    "province": "湖北省",
+    "latitude": 32.1515,
+    "longitude": 112.293
+  },
+  {
+    "id": 233,
+    "airport_name": "镶黄旗新宝拉格",
+    "airport_code": "XHQ",
+    "city": "镶黄旗",
+    "province": "内蒙古自治区",
+    "latitude": 42.2401,
+    "longitude": 113.84
+  },
+  {
+    "id": 234,
+    "airport_name": "甘南夏河",
+    "airport_code": "GXH",
+    "city": "夏河",
+    "province": "甘肃省",
+    "latitude": 35.2025,
+    "longitude": 102.522
+  },
+  {
+    "id": 235,
+    "airport_name": "西昌青山",
+    "airport_code": "XIC",
+    "city": "西昌",
+    "province": "四川省",
+    "latitude": 27.9579,
+    "longitude": 102.192
+  },
+  {
+    "id": 236,
+    "airport_name": "锡林浩特",
+    "airport_code": "XIL",
+    "city": "锡林浩特",
+    "province": "内蒙古自治区",
+    "latitude": 43.9146,
+    "longitude": 115.966
+  },
+  {
+    "id": 237,
+    "airport_name": "厦门高崎",
+    "airport_code": "XMN",
+    "city": "厦门",
+    "province": "福建省",
+    "latitude": 24.5394,
+    "longitude": 118.137
+  },
+  {
+    "id": 238,
+    "airport_name": "西宁曹家堡",
+    "airport_code": "XNN",
+    "city": "西宁",
+    "province": "青海省",
+    "latitude": 36.6172,
+    "longitude": 101.778
+  },
+  {
+    "id": 239,
+    "airport_name": "邢台褡裢",
+    "airport_code": "XNT",
+    "city": "邢台",
+    "province": "河北省",
+    "latitude": 36.8444,
+    "longitude": 114.506
+  },
+  {
+    "id": 240,
+    "airport_name": "兴义",
+    "airport_code": "ACX",
+    "city": "兴义",
+    "province": "贵州省",
+    "latitude": 25.0824,
+    "longitude": 104.962
+  },
+  {
+    "id": 241,
+    "airport_name": "新巴尔虎右旗宝格德",
+    "airport_code": "XRQ",
+    "city": "新巴尔虎右旗",
+    "province": "内蒙古自治区",
+    "latitude": 48.5819,
+    "longitude": 116.945
+  },
+  {
+    "id": 242,
+    "airport_name": "徐州观音",
+    "airport_code": "XUZ",
+    "city": "徐州",
+    "province": "江苏省",
+    "latitude": 34.0519,
+    "longitude": 117.562
+  },
+  {
+    "id": 243,
+    "airport_name": "那拉提",
+    "airport_code": "NLT",
+    "city": "新源",
+    "province": "新疆维吾尔自治区",
+    "latitude": 43.3284,
+    "longitude": 84.0039
+  },
+  {
+    "id": 244,
+    "airport_name": "香港",
+    "airport_code": "HKG",
+    "city": "中国香港",
+    "province": "中国香港",
+    "latitude": 31.449,
+    "longitude": 121.341
+  },
+  {
+    "id": 245,
+    "airport_name": "鄂尔多斯伊金霍洛",
+    "airport_code": "DSN",
+    "city": "鄂尔多斯",
+    "province": "内蒙古自治区",
+    "latitude": 39.4963,
+    "longitude": 109.866
+  },
+  {
+    "id": 246,
+    "airport_name": "鄂托克前旗",
+    "airport_code": "OTQ",
+    "city": "鄂托克前旗",
+    "province": "内蒙古自治区",
+    "latitude": 38.1884,
+    "longitude": 107.471
+  },
+  {
+    "id": 247,
+    "airport_name": "额济纳旗桃来",
+    "airport_code": "EJN",
+    "city": "额济纳旗",
+    "province": "内蒙古自治区",
+    "latitude": 41.9541,
+    "longitude": 101.056
+  },
+  {
+    "id": 248,
+    "airport_name": "恩施许家坪",
+    "airport_code": "ENH",
+    "city": "恩施",
+    "province": "湖北省",
+    "latitude": 30.321,
+    "longitude": 109.487
+  },
+  {
+    "id": 249,
+    "airport_name": "二连浩特赛乌苏",
+    "airport_code": "ERL",
+    "city": "二连浩特",
+    "province": "内蒙古自治区",
+    "latitude": 43.4868,
+    "longitude": 111.694
+  },
+  {
+    "id": 250,
+    "airport_name": "鄂托克旗乌兰",
+    "airport_code": "OTO",
+    "city": "鄂托克旗",
+    "province": "内蒙古自治区",
+    "latitude": 38.9897,
+    "longitude": 108.062
+  },
+  {
+    "id": 251,
+    "airport_name": "鄂州花湖",
+    "airport_code": "EHU",
+    "city": "鄂州",
+    "province": "湖北省",
+    "latitude": 30.3216,
+    "longitude": 115.038
+  },
+  {
+    "id": 252,
+    "airport_name": "库车龟兹",
+    "airport_code": "KCA",
+    "city": "库车",
+    "province": "新疆维吾尔自治区",
+    "latitude": 29.6662,
+    "longitude": 106.562
+  },
+  {
+    "id": 253,
+    "airport_name": "康定",
+    "airport_code": "KGT",
+    "city": "康定",
+    "province": "四川省",
+    "latitude": 30.1399,
+    "longitude": 101.741
+  },
+  {
+    "id": 254,
+    "airport_name": "喀什徕宁",
+    "airport_code": "KHG",
+    "city": "喀什",
+    "province": "新疆维吾尔自治区",
+    "latitude": 39.5425,
+    "longitude": 76.0266
+  },
+  {
+    "id": 255,
+    "airport_name": "布尔津喀纳斯",
+    "airport_code": "KJI",
+    "city": "喀纳斯",
+    "province": "新疆维吾尔自治区",
+    "latitude": 47.6991,
+    "longitude": 86.8822
+  },
+  {
+    "id": 256,
+    "airport_name": "昆明长水",
+    "airport_code": "KMG",
+    "city": "昆明",
+    "province": "云南省",
+    "latitude": 25.0969,
+    "longitude": 102.929
+  },
+  {
+    "id": 257,
+    "airport_name": "库尔勒梨城",
+    "airport_code": "KRL",
+    "city": "库尔勒",
+    "province": "新疆维吾尔自治区",
+    "latitude": 41.6228,
+    "longitude": 86.1423
+  },
+  {
+    "id": 258,
+    "airport_name": "克拉玛依古海",
+    "airport_code": "KRY",
+    "city": "克拉玛依",
+    "province": "新疆维吾尔自治区",
+    "latitude": 45.4672,
+    "longitude": 84.9564
+  },
+  {
+    "id": 259,
+    "airport_name": "凯里黄平",
+    "airport_code": "KJH",
+    "city": "凯里",
+    "province": "贵州省",
+    "latitude": 26.9054,
+    "longitude": 107.917
+  },
+  {
+    "id": 260,
+    "airport_name": "南昌昌北",
+    "airport_code": "KHN",
+    "city": "南昌",
+    "province": "江西省",
+    "latitude": 28.5455,
+    "longitude": 115.944
+  },
+  {
+    "id": 261,
+    "airport_name": "南充高坪",
+    "airport_code": "NAO",
+    "city": "南充",
+    "province": "四川省",
+    "latitude": 30.7946,
+    "longitude": 106.168
+  },
+  {
+    "id": 262,
+    "airport_name": "宁波栎社",
+    "airport_code": "NGB",
+    "city": "宁波",
+    "province": "浙江省",
+    "latitude": 29.8184,
+    "longitude": 121.467
+  },
+  {
+    "id": 263,
+    "airport_name": "墨尔根",
+    "airport_code": "NJJ",
+    "city": "嫩江",
+    "province": "黑龙江省",
+    "latitude": 49.2446,
+    "longitude": 125.348
+  },
+  {
+    "id": 264,
+    "airport_name": "南京禄口",
+    "airport_code": "NKG",
+    "city": "南京",
+    "province": "江苏省",
+    "latitude": 31.7305,
+    "longitude": 118.875
+  },
+  {
+    "id": 265,
+    "airport_name": "宁蒗泸沽湖",
+    "airport_code": "NLH",
+    "city": "宁蒗",
+    "province": "云南省",
+    "latitude": 27.5385,
+    "longitude": 100.762
+  },
+  {
+    "id": 266,
+    "airport_name": "南宁吴圩",
+    "airport_code": "NNG",
+    "city": "南宁",
+    "province": "广西壮族自治区",
+    "latitude": 22.608,
+    "longitude": 108.184
+  },
+  {
+    "id": 267,
+    "airport_name": "南阳姜营",
+    "airport_code": "NNY",
+    "city": "南阳",
+    "province": "河南省",
+    "latitude": 32.9811,
+    "longitude": 112.622
+  },
+  {
+    "id": 268,
+    "airport_name": "南通兴东",
+    "airport_code": "NTG",
+    "city": "南通",
+    "province": "江苏省",
+    "latitude": 32.0732,
+    "longitude": 120.984
+  },
+  {
+    "id": 269,
+    "airport_name": "马祖南竿",
+    "airport_code": "LZN",
+    "city": "南竿乡",
+    "province": "中国台湾",
+    "latitude": 26.1446,
+    "longitude": 119.944
+  },
+  {
+    "id": 270,
+    "airport_name": "赣州黄金",
+    "airport_code": "KOW",
+    "city": "赣州",
+    "province": "江西省",
+    "latitude": 25.8453,
+    "longitude": 114.785
+  },
+  {
+    "id": 271,
+    "airport_name": "广州白云",
+    "airport_code": "CAN",
+    "city": "广州",
+    "province": "广东省",
+    "latitude": 23.3711,
+    "longitude": 113.301
+  },
+  {
+    "id": 272,
+    "airport_name": "果洛玛沁",
+    "airport_code": "GMQ",
+    "city": "果洛",
+    "province": "青海省",
+    "latitude": 34.4183,
+    "longitude": 100.306
+  },
+  {
+    "id": 273,
+    "airport_name": "贵阳龙洞堡",
+    "airport_code": "KWE",
+    "city": "贵阳",
+    "province": "贵州省",
+    "latitude": 26.5428,
+    "longitude": 106.801
+  },
+  {
+    "id": 274,
+    "airport_name": "桂林两江",
+    "airport_code": "KWL",
+    "city": "桂林",
+    "province": "广西壮族自治区",
+    "latitude": 25.2173,
+    "longitude": 110.048
+  },
+  {
+    "id": 275,
+    "airport_name": "格尔木",
+    "airport_code": "GOQ",
+    "city": "格尔木",
+    "province": "青海省",
+    "latitude": 36.4005,
+    "longitude": 94.7881
+  },
+  {
+    "id": 276,
+    "airport_name": "固原六盘山",
+    "airport_code": "GYU",
+    "city": "固原",
+    "province": "宁夏回族自治区",
+    "latitude": 35.6153,
+    "longitude": 106.12
+  },
+  {
+    "id": 277,
+    "airport_name": "广元盘龙",
+    "airport_code": "GYS",
+    "city": "广元",
+    "province": "四川省",
+    "latitude": 32.3888,
+    "longitude": 105.7
+  },
+  {
+    "id": 278,
+    "airport_name": "甘孜格萨尔",
+    "airport_code": "GZG",
+    "city": "甘孜",
+    "province": "四川省",
+    "latitude": 31.756,
+    "longitude": 99.554
+  },
+  {
+    "id": 279,
+    "airport_name": "高雄",
+    "airport_code": "KHH",
+    "city": "中国高雄",
+    "province": "中国台湾",
+    "latitude": 22.6174,
+    "longitude": 120.316
+  },
+  {
+    "id": 280,
+    "airport_name": "日喀则和平",
+    "airport_code": "RKZ",
+    "city": "日喀则",
+    "province": "西藏自治区",
+    "latitude": 29.349,
+    "longitude": 89.3147
+  },
+  {
+    "id": 281,
+    "airport_name": "日照山字河",
+    "airport_code": "RIZ",
+    "city": "日照",
+    "province": "山东省",
+    "latitude": 35.5286,
+    "longitude": 119.471
+  },
+  {
+    "id": 282,
+    "airport_name": "若羌楼兰",
+    "airport_code": "RQA",
+    "city": "若羌",
+    "province": "新疆维吾尔自治区",
+    "latitude": 38.9731,
+    "longitude": 88.0157
+  },
+  {
+    "id": 283,
+    "airport_name": "阿勒泰雪都",
+    "airport_code": "AAT",
+    "city": "阿勒泰",
+    "province": "新疆维吾尔自治区",
+    "latitude": 47.7519,
+    "longitude": 88.0863
+  },
+  {
+    "id": 284,
+    "airport_name": "阿拉尔塔里木",
+    "airport_code": "ACF",
+    "city": "阿拉尔",
+    "province": "新疆维吾尔自治区",
+    "latitude": 41.0702,
+    "longitude": 83.1961
+  },
+  {
+    "id": 285,
+    "airport_name": "阿鲁科尔沁旗",
+    "airport_code": "AEQ",
+    "city": "阿鲁科尔沁旗",
+    "province": "内蒙古自治区",
+    "latitude": 43.8723,
+    "longitude": 120.066
+  },
+  {
+    "id": 286,
+    "airport_name": "阿里昆莎",
+    "airport_code": "NGQ",
+    "city": "阿里",
+    "province": "西藏自治区",
+    "latitude": 32.0993,
+    "longitude": 80.0554
+  },
+  {
+    "id": 287,
+    "airport_name": "安康富强",
+    "airport_code": "AKA",
+    "city": "安康",
+    "province": "陕西省",
+    "latitude": 32.7508,
+    "longitude": 108.881
+  },
+  {
+    "id": 288,
+    "airport_name": "阿克苏红旗坡",
+    "airport_code": "AKU",
+    "city": "阿克苏",
+    "province": "新疆维吾尔自治区",
+    "latitude": 41.263,
+    "longitude": 80.292
+  },
+  {
+    "id": 289,
+    "airport_name": "阿拉善右旗巴丹吉林",
+    "airport_code": "RHT",
+    "city": "阿拉善右旗",
+    "province": "内蒙古自治区",
+    "latitude": 39.2247,
+    "longitude": 101.547
+  },
+  {
+    "id": 290,
+    "airport_name": "阿拉善左旗巴彦浩特",
+    "airport_code": "AXF",
+    "city": "阿拉善左旗",
+    "province": "内蒙古自治区",
+    "latitude": 38.7479,
+    "longitude": 105.59
+  },
+  {
+    "id": 291,
+    "airport_name": "鞍山腾鳌",
+    "airport_code": "AOG",
+    "city": "鞍山",
+    "province": "辽宁省",
+    "latitude": 41.1067,
+    "longitude": 122.861
+  },
+  {
+    "id": 292,
+    "airport_name": "安庆天柱山",
+    "airport_code": "AQG",
+    "city": "安庆",
+    "province": "安徽省",
+    "latitude": 30.7168,
+    "longitude": 116.469
+  },
+  {
+    "id": 293,
+    "airport_name": "阿荣",
+    "airport_code": "ROQ",
+    "city": "阿荣旗",
+    "province": "内蒙古自治区",
+    "latitude": 48.1258,
+    "longitude": 123.459
+  },
+  {
+    "id": 294,
+    "airport_name": "安顺黄果树",
+    "airport_code": "AVA",
+    "city": "安顺",
+    "province": "贵州省",
+    "latitude": 26.0134,
+    "longitude": 105.682
+  },
+  {
+    "id": 295,
+    "airport_name": "安阳红旗渠",
+    "airport_code": "HQQ",
+    "city": "安阳",
+    "province": "河南省",
+    "latitude": 36.0823,
+    "longitude": 114.47
+  },
+  {
+    "id": 296,
+    "airport_name": "阿尔山伊尔施",
+    "airport_code": "YIE",
+    "city": "阿尔山",
+    "province": "内蒙古自治区",
+    "latitude": 47.3122,
+    "longitude": 119.919
+  },
+  {
+    "id": 297,
+    "airport_name": "澳门",
+    "airport_code": "MFM",
+    "city": "中国澳门",
+    "province": "中国澳门",
+    "latitude": 22.1868,
+    "longitude": 113.543
+  },
+  {
+    "id": 298,
+    "airport_name": "攀枝花保安营",
+    "airport_code": "PZI",
+    "city": "攀枝花",
+    "province": "四川省",
+    "latitude": 26.5351,
+    "longitude": 101.796
+  },
+  {
+    "id": 299,
+    "airport_name": "合肥新桥",
+    "airport_code": "HFE",
+    "city": "合肥",
+    "province": "安徽省",
+    "latitude": 31.6262,
+    "longitude": 117.134
+  },
+  {
+    "id": 300,
+    "airport_name": "上海虹桥",
+    "airport_code": "SHA",
+    "city": "上海",
+    "province": "上海直辖市",
+    "latitude": 31.1972,
+    "longitude": 121.34
+  },
+  {
+    "id": 301,
+    "airport_name": "石家庄栾城",
+    "airport_code": "LCT",
+    "city": "石家庄",
+    "province": "河北省",
+    "latitude": 37.8852,
+    "longitude": 114.658
+  },
+  {
+    "id": 302,
+    "airport_name": "成都双流",
+    "airport_code": "CTU",
+    "city": "成都",
+    "province": "四川省",
+    "latitude": 30.5821,
+    "longitude": 103.927
+  },
+  {
+    "id": 303,
+    "airport_name": "太原尧城",
+    "airport_code": "TYC",
+    "city": "太原",
+    "province": "山西省",
+    "latitude": 37.9333,
+    "longitude": 112.529
+  },
+  {
+    "id": 304,
+    "airport_name": "桃园",
+    "airport_code": "TPE",
+    "city": "中国台北",
+    "province": "中国台湾",
+    "latitude": 25.0345,
+    "longitude": 121.567
+  },
+  {
+    "id": 305,
+    "airport_name": "徐州新沂棋盘",
+    "airport_code": "XNY",
+    "city": "徐州",
+    "province": "江苏省",
+    "latitude": 34.217,
+    "longitude": 118.234
+  },
+  {
+    "id": 306,
+    "airport_name": "珠海金湾",
+    "airport_code": "ZUH",
+    "city": "珠海",
+    "province": "广东省",
+    "latitude": 22.008,
+    "longitude": 113.379
+  },
+  {
+    "id": 307,
+    "airport_name": "北京首都",
+    "airport_code": "PEK",
+    "city": "北京",
+    "province": "北京直辖市",
+    "latitude": 40.0779,
+    "longitude": 116.603
+  },
+  {
+    "id": 308,
+    "airport_name": "北京大兴",
+    "airport_code": "PKX",
+    "city": "北京",
+    "province": "北京直辖市",
+    "latitude": 39.5798,
+    "longitude": 116.449
+  }
+]

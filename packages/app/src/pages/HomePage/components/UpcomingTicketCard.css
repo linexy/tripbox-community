@@ -1,0 +1,279 @@
+.upcoming-card {
+  position: relative;
+  margin: 12px 25px;
+  padding: 12px 14px;
+  background: var(--ion-card-background, #fff);
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+  transition: box-shadow 0.15s;
+}
+
+.upcoming-card:active {
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Header: 4-column grid (2 rows) ===== */
+.tc-header {
+  display: grid;
+  grid-template-columns: auto 1fr auto auto;
+  row-gap: 2px;
+  padding: 4px 0;
+  column-gap: 10px;
+  align-items: baseline;
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+/* Center middle column */
+.tc-header> :nth-child(4n+2) {
+  text-align: center;
+}
+
+/* Right-align 3rd column (arrival time / arrival station) */
+.tc-header> :nth-child(4n+3) {
+  text-align: right;
+  padding-right: 20px;
+}
+
+/* Right-align 4th column */
+.tc-header> :nth-child(4n) {
+  text-align: right;
+}
+
+/* Middle column: train number + duration, spans 2 rows */
+.tc-mid {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  align-self: center;
+}
+
+/* Divider line between train number and duration */
+.tc-mid-line {
+  width: 60%;
+  height: 1px;
+  background: #ddd;
+  border-radius: 1px;
+  position: relative;
+}
+
+/* Row 1: times */
+.tc-time {
+  font-size: 18px;
+  font-weight: 800;
+  color: #1f2937;
+  white-space: nowrap;
+}
+
+.tc-train-num {
+  font-size: 13px;
+  font-weight: 800;
+  color: #1f2937;
+  white-space: nowrap;
+}
+
+.tc-flight-num-row {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 0;
+}
+
+.tc-airline-logo,
+.tc-airline-badge {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  flex: 0 0 auto;
+}
+
+.tc-airline-logo {
+  display: block;
+  object-fit: contain;
+  padding: 1px;
+}
+
+.tc-airline-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0b79d0 0%, #0a5aa8 100%);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+/* Train number + category tag row */
+.tc-train-num-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.tc-category-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  padding: 0 3px;
+  height: 14px;
+  min-width: 14px;
+  border-radius: 3px;
+  color: #fff;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.tc-price {
+  font-size: 15px;
+  font-weight: 600;
+  color: #eb8640;
+}
+
+/* Row 2: stations */
+.tc-station {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 13px;
+  color: #666;
+
+}
+
+.tc-station-arr {
+  grid-column: 3;
+  justify-content: flex-end;
+  padding-right: 20px;
+}
+
+.tc-duration {
+  font-size: 11px;
+  color: #999;
+}
+
+/* Station type tags (始/过/终) */
+.tc-station-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  padding: 0 3px;
+  height: 14px;
+  min-width: 14px;
+  border-radius: 3px;
+  color: #fff;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.tc-tag-start {
+  background: #f69024;
+}
+
+.tc-tag-pass {
+  background: #3b99fb;
+}
+
+.tc-tag-end {
+  background: #3bc18c;
+}
+
+/* ===== Details row ===== */
+.tc-details {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  color: #999;
+}
+
+@media (prefers-color-scheme: dark) {
+
+  .tc-time,
+  .tc-train-num,
+  .tc-station,
+  .tc-duration,
+  .tc-details {
+    color: var(--app-text-body);
+  }
+}
+
+.tc-status {
+  margin-left: auto;
+}
+
+/* ===== Preview overlay ===== */
+.upcoming-preview-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  animation: overlay-fade-in 0.2s ease;
+}
+
+.upcoming-preview-content {
+  width: 100%;
+  max-width: 400px;
+  animation: preview-slide-up 0.25s ease;
+}
+
+.upcoming-preview-content .real-ticket {
+  margin: 0 16px;
+}
+
+@keyframes overlay-fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes preview-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 389px) {
+  .upcoming-card {
+    margin: 10px 14px;
+    padding: 10px 12px;
+  }
+
+  .tc-time {
+    font-size: 16px;
+  }
+
+  .tc-train-num,
+  .tc-station {
+    font-size: 12px;
+  }
+
+  .tc-price {
+    font-size: 14px;
+  }
+}
