@@ -9,6 +9,7 @@ import {
 import { Plane } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { isToday } from '@tripbox/shared';
+import { isAndroidNative } from '../../utils/platform';
 import { useHomeTickets } from '../../hooks/useHomeTickets';
 import { useCheckingPortUpdater } from '../../hooks/useCheckingPortUpdater';
 import { useTrainLiveStatus } from '../../hooks/useTrainLiveStatus';
@@ -18,6 +19,7 @@ import UpcomingTrips from './components/UpcomingTrips';
 import './components/HomeComponents.css';
 
 const HomePage: React.FC = () => {
+  const appName = isAndroidNative() ? 'tripbox' : 'TripBox';
   const homeSnapshot = useHomeTickets();
   const allTickets = homeSnapshot?.allTickets;
   const upcoming = homeSnapshot?.upcomingTickets;
@@ -81,13 +83,13 @@ const HomePage: React.FC = () => {
     <IonPage>
       <IonHeader>
         <IonToolbar>
-          <IonTitle>TripBox</IonTitle>
+          <IonTitle>{appName}</IonTitle>
         </IonToolbar>
       </IonHeader>
       <IonContent fullscreen>
         <IonHeader collapse="condense">
           <IonToolbar>
-            <IonTitle size="large">TripBox</IonTitle>
+            <IonTitle size="large">{appName}</IonTitle>
           </IonToolbar>
         </IonHeader>
 

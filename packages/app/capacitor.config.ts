@@ -2,7 +2,7 @@ import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'com.tripbox.community',
-  appName: 'TripBox 社区版',
+  appName: 'tripbox',
   webDir: 'dist',
   loggingBehavior: 'none',
   server: {
